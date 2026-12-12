@@ -1,0 +1,401 @@
+rank,site_code,site_name,trust,site_type,year,floor_area_m2,mean_build_year,high_risk_backlog,significant_risk_backlog,moderate_risk_backlog,low_risk_backlog,weighted_backlog,worst_band_present,recommended_action,funded_at_a_tenth_of_the_backlog,how_this_figure_was_produced,guidance_says,guidance_citation
+1,RCF22,AIREDALE GENERAL HOSPITAL,AIREDALE NHS FOUNDATION TRUST,General acute hospital,2025-26,72848.0,1980.9,273133843.0,1124452.0,15152525.0,4697698.0,2770838986.0,high,Fund now. Risk of imminent failure or breach.,True,Partial 6 Facet Survey– Physical Condition (Building and M&E) and Statutory Compliance Audit (Fire etc); 81 - 100% of floor area surveyed under the risk-adjusted guidance,"Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+2,RYJ02,CHARING CROSS HOSPITAL,IMPERIAL COLLEGE HEALTHCARE NHS TRUST,General acute hospital,2025-26,118508.0,1974.1,211214269.0,252018250.0,2281616.0,2572710.0,3127351632.0,high,Fund now. Risk of imminent failure or breach.,False,"Trust/Internal survey, Desktop exercise; Rolling programme of floor area surveyed under the risk-adjusted guidance","Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+3,RYJ01,ST MARY'S HOSPITAL,IMPERIAL COLLEGE HEALTHCARE NHS TRUST,General acute hospital,2025-26,86462.0,1959.6,172570317.0,146853972.0,3351148.0,2985638.0,2322806992.0,high,Fund now. Risk of imminent failure or breach.,False,"Trust/Internal survey, Desktop exercise; Rolling programme of floor area surveyed under the risk-adjusted guidance","Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+4,RJ611,CROYDON UNIVERSITY HOSPITAL,CROYDON HEALTH SERVICES NHS TRUST,General acute hospital,2025-26,79088.0,1972.6,132717785.0,46778501.0,3110822.0,80963.0,1520594461.0,high,Fund now. Risk of imminent failure or breach.,False,"Formal 6 facet survey, Desktop exercise; 81 - 100% of floor area surveyed under the risk-adjusted guidance","Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+5,RRK15,QUEEN ELIZABETH HOSPITAL BIRMINGHAM,UNIVERSITY HOSPITALS BIRMINGHAM NHS FOUNDATION TRUST,General acute hospital,2025-26,213247.0,1992.6,132479010.0,99139084.0,32167258.0,12462972.0,1798143924.0,high,Fund now. Risk of imminent failure or breach.,False,Desktop exercise; 0 of floor area surveyed under the risk-adjusted guidance,"Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+6,RXQ50,WYCOMBE HOSPITAL,BUCKINGHAMSHIRE HEALTHCARE NHS TRUST,General acute hospital,2025-26,65507.0,1977.4,109047249.0,17377064.0,17659462.0,4381507.0,1199681177.0,high,Fund now. Risk of imminent failure or breach.,False,Partial 6 Facet Survey– Physical Condition (Building and M&E) and Statutory Compliance Audit (Fire etc); 61 - 80% of floor area surveyed under the risk-adjusted guidance,"Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+7,R1HNH,NEWHAM GENERAL HOSPITAL,BARTS HEALTH NHS TRUST,General acute hospital,2025-26,47495.0,1991.8,100000000.0,88900000.0,48000000.0,8000000.0,1459600000.0,high,Fund now. Risk of imminent failure or breach.,False,Desktop exercise; Rolling programme of floor area surveyed under the risk-adjusted guidance,"Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+8,RKEQ4,THE WHITTINGTON HOSPITAL,WHITTINGTON HEALTH NHS TRUST,General acute hospital,2025-26,65084.0,1969.0,99999999.0,50706511.0,21539737.0,9408148.0,1255313656.0,high,Fund now. Risk of imminent failure or breach.,False,Formal 6 facet survey; 81 - 100% of floor area surveyed under the risk-adjusted guidance,"Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+9,RYJ03,HAMMERSMITH HOSPITAL,IMPERIAL COLLEGE HEALTHCARE NHS TRUST,General acute hospital,2025-26,76830.0,1969.7,93477869.0,49163814.0,1831895.0,546437.0,1135644173.0,high,Fund now. Risk of imminent failure or breach.,False,"Trust/Internal survey, Desktop exercise; Rolling programme of floor area surveyed under the risk-adjusted guidance","Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+10,RGP75,JAMES PAGET HOSPITAL,JAMES PAGET UNIVERSITY HOSPITALS NHS FOUNDATION TRUST,General acute hospital,2025-26,65056.0,1989.3,84381634.0,11062513.0,13971456.0,2650192.0,918659496.0,high,Fund now. Risk of imminent failure or breach.,False,Desktop exercise; 1 - 20% of floor area surveyed under the risk-adjusted guidance,"Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+11,RCX70,THE QUEEN ELIZABETH HOSPITAL,THE QUEEN ELIZABETH HOSPITAL KING'S LYNN NHS FOUNDATION TRUST,General acute hospital,2025-26,66625.0,1988.7,79761877.0,29108037.0,28315880.0,1254885.0,971937563.0,high,Fund now. Risk of imminent failure or breach.,False,Partial 6 Facet Survey– Physical Condition (Building and M&E) and Statutory Compliance Audit (Fire etc); 1 - 20% of floor area surveyed under the risk-adjusted guidance,"Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+12,RGR50,WEST SUFFOLK HOSPITAL,WEST SUFFOLK NHS FOUNDATION TRUST,General acute hospital,2025-26,60690.0,1984.5,77687751.0,14804960.0,26028944.0,148302.0,888303540.0,high,Fund now. Risk of imminent failure or breach.,False,Formal 6 facet survey; 81 - 100% of floor area surveyed under the risk-adjusted guidance,"Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+13,RRVNQ,NATIONAL HOSPITAL NEUROLOGY/NEUROSURGERY,UNIVERSITY COLLEGE LONDON HOSPITALS NHS FOUNDATION TRUST,Specialist hospital (acute only),2025-26,37567.0,1967.2,74917121.0,32923741.0,17132245.0,0.0,915130664.0,high,Fund now. Risk of imminent failure or breach.,False,"Trust/Internal survey, Desktop exercise; Rolling programme of floor area surveyed under the risk-adjusted guidance","Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+14,RAL01,ROYAL FREE HOSPITAL,ROYAL FREE LONDON NHS FOUNDATION TRUST,General acute hospital,2025-26,151923.0,1972.1,72464000.0,41261000.0,10946000.0,7137140.0,918713140.0,high,Fund now. Risk of imminent failure or breach.,False,Partial 6 Facet Survey– Physical Condition (Building and M&E) and Statutory Compliance Audit (Fire etc); 81 - 100% of floor area surveyed under the risk-adjusted guidance,"Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+15,RGT01,ADDENBROOKE'S HOSPITAL,CAMBRIDGE UNIVERSITY HOSPITALS NHS FOUNDATION TRUST,General acute hospital,2025-26,237120.0,1986.8,70169641.0,103134874.0,90659817.0,14703427.0,1310258967.0,high,Fund now. Risk of imminent failure or breach.,False,Trust/Internal survey; 81 - 100% of floor area surveyed under the risk-adjusted guidance,"Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+16,RQXM1,HOMERTON UNIVERSITY HOSPITAL,HOMERTON HEALTHCARE NHS FOUNDATION TRUST,General acute hospital,2025-26,60995.0,1987.1,52320485.0,50609683.0,66347936.0,47520.0,858386974.0,high,Fund now. Risk of imminent failure or breach.,False,Formal 6 facet survey; 81 - 100% of floor area surveyed under the risk-adjusted guidance,"Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+17,RDE03,IPSWICH HOSPITAL,EAST SUFFOLK AND NORTH ESSEX NHS FOUNDATION TRUST,General acute hospital,2025-26,102062.0,1981.3,51401358.0,48826085.0,43636950.0,3546236.0,800138056.0,high,Fund now. Risk of imminent failure or breach.,False,Formal 6 facet survey; Rolling programme of floor area surveyed under the risk-adjusted guidance,"Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+18,RTH08,THE JOHN RADCLIFFE HOSPITAL,OXFORD UNIVERSITY HOSPITALS NHS FOUNDATION TRUST,General acute hospital,2025-26,186493.0,1990.3,50298359.0,78059468.0,60199897.0,8261719.0,943882975.0,high,Fund now. Risk of imminent failure or breach.,False,Desktop exercise; 0 of floor area surveyed under the risk-adjusted guidance,"Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+19,RHW01,ROYAL BERKSHIRE HOSPITAL,ROYAL BERKSHIRE NHS FOUNDATION TRUST,General acute hospital,2025-26,120317.0,1985.2,49100948.0,56406965.0,44419896.0,25107440.0,830584572.0,high,Fund now. Risk of imminent failure or breach.,False,Desktop exercise; 81 - 100% of floor area surveyed under the risk-adjusted guidance,"Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+20,RAS01,THE HILLINGDON HOSPITAL,THE HILLINGDON HOSPITALS NHS FOUNDATION TRUST,General acute hospital,2025-26,59852.0,1977.5,47759420.0,28840472.0,3974977.0,2177036.0,603083078.0,high,Fund now. Risk of imminent failure or breach.,False,Formal 6 facet survey; 81 - 100% of floor area surveyed under the risk-adjusted guidance,"Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+21,RVR05,ST HELIER HOSPITAL,EPSOM AND ST HELIER UNIVERSITY HOSPITALS NHS TRUST,General acute hospital,2025-26,56806.0,1934.6,45764326.0,32059309.0,22558548.0,292380.0,631289972.0,high,Fund now. Risk of imminent failure or breach.,False,Partial 6 Facet Survey– Physical Condition (Building and M&E) and Statutory Compliance Audit (Fire etc); Rolling programme of floor area surveyed under the risk-adjusted guidance,"Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+22,RC971,LUTON AND DUNSTABLE HOSPITAL,BEDFORDSHIRE HOSPITALS NHS FOUNDATION TRUST,General acute hospital,2025-26,95218.0,1986.4,45255992.0,31182572.0,31608570.0,2245879.0,642753227.0,high,Fund now. Risk of imminent failure or breach.,False,"Desktop exercise, Other; 1 - 20% of floor area surveyed under the risk-adjusted guidance","Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+23,R1K01,NORTHWICK PARK AND ST MARK'S,LONDON NORTH WEST UNIVERSITY HEALTHCARE NHS TRUST,General acute hospital,2025-26,123308.0,1970.0,43898914.0,75528703.0,169999912.0,21499445.0,1102603221.0,high,Fund now. Risk of imminent failure or breach.,False,"Formal 6 facet survey, Other; Rolling programme of floor area surveyed under the risk-adjusted guidance","Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+24,RTD02,ROYAL VICTORIA INFIRMARY,THE NEWCASTLE UPON TYNE HOSPITALS NHS FOUNDATION TRUST,General acute hospital,2025-26,221220.0,1998.6,41586684.0,7872606.0,24246765.0,31741140.0,527591934.0,high,Fund now. Risk of imminent failure or breach.,False,Desktop exercise; 81 - 100% of floor area surveyed under the risk-adjusted guidance,"Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+25,RRV30,UCL AT WESTMORELAND STREET (THE HEART HOSPITAL),UNIVERSITY COLLEGE LONDON HOSPITALS NHS FOUNDATION TRUST,General acute hospital,2025-26,12318.0,1976.2,37648178.0,13984101.0,9069143.0,4762290.0,455318760.0,high,Fund now. Risk of imminent failure or breach.,False,"Trust/Internal survey, Desktop exercise; Rolling programme of floor area surveyed under the risk-adjusted guidance","Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+26,RRVORS,OTHER REPORTABLE SITES,UNIVERSITY COLLEGE LONDON HOSPITALS NHS FOUNDATION TRUST,Other Reportable Site,2025-26,31971.0,1961.2,36692158.0,15160594.0,13714898.0,14487137.0,469480889.0,high,Fund now. Risk of imminent failure or breach.,False,"Trust/Internal survey, Desktop exercise; Rolling programme of floor area surveyed under the risk-adjusted guidance","Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+27,RVWAE,UNIVERSITY HOSPITAL OF NORTH TEES,NORTH TEES AND HARTLEPOOL NHS FOUNDATION TRUST,General acute hospital,2025-26,80970.0,1973.1,36682018.0,37770524.0,23032371.0,48998413.0,612965431.0,high,Fund now. Risk of imminent failure or breach.,False,Formal 6 facet survey; 81 - 100% of floor area surveyed under the risk-adjusted guidance,"Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+28,RVV01,WILLIAM HARVEY HOSPITAL,EAST KENT HOSPITALS UNIVERSITY NHS FOUNDATION TRUST,General acute hospital,2025-26,70422.0,1989.0,34500934.0,21484589.0,39049145.0,6966349.0,516012335.0,high,Fund now. Risk of imminent failure or breach.,False,Formal 6 facet survey; 81 - 100% of floor area surveyed under the risk-adjusted guidance,"Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+29,RA701,BRISTOL ROYAL INFIRMARY,UNIVERSITY HOSPITALS BRISTOL AND WESTON NHS FOUNDATION TRUST,General acute hospital,2025-26,174248.0,1979.6,32054059.0,24602998.0,24215714.0,9208452.0,476592462.0,high,Fund now. Risk of imminent failure or breach.,False,Partial 6 Facet Survey– Physical Condition (Building and M&E) and Statutory Compliance Audit (Fire etc); 81 - 100% of floor area surveyed under the risk-adjusted guidance,"Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+30,R1H13,MILE END HOSPITAL,BARTS HEALTH NHS TRUST,Non inpatient,2025-26,30748.0,2001.8,31650000.0,35050000.0,3880000.0,3600000.0,468060000.0,high,Fund now. Risk of imminent failure or breach.,False,Desktop exercise; 81 - 100% of floor area surveyed under the risk-adjusted guidance,"Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+31,RAS02,MOUNT VERNON HOSPITAL,THE HILLINGDON HOSPITALS NHS FOUNDATION TRUST,General acute hospital,2025-26,19461.0,1957.4,30742480.0,21661454.0,5558750.0,1466451.0,406654567.0,high,Fund now. Risk of imminent failure or breach.,False,Formal 6 facet survey; 81 - 100% of floor area surveyed under the risk-adjusted guidance,"Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+32,RVVKC,KENT AND CANTERBURY HOSPITAL,EAST KENT HOSPITALS UNIVERSITY NHS FOUNDATION TRUST,General acute hospital,2025-26,62678.0,1969.1,29989916.0,24719856.0,31435949.0,13179280.0,474829762.0,high,Fund now. Risk of imminent failure or breach.,False,Formal 6 facet survey; 81 - 100% of floor area surveyed under the risk-adjusted guidance,"Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+33,RMP01,TAMESIDE GENERAL HOSPITAL,TAMESIDE AND GLOSSOP INTEGRATED CARE NHS FOUNDATION TRUST,General acute hospital,2025-26,79713.0,1989.1,29582387.0,26959303.0,18958134.0,11747266.0,453324616.0,high,Fund now. Risk of imminent failure or breach.,False,Formal 6 facet survey; 81 - 100% of floor area surveyed under the risk-adjusted guidance,"Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+34,RAX01,KINGSTON HOSPITAL,KINGSTON AND RICHMOND NHS FOUNDATION TRUST,General acute hospital,2025-26,68137.0,1985.9,28739093.0,5947227.0,496084.0,225826.0,312397832.0,high,Fund now. Risk of imminent failure or breach.,False,Desktop exercise; 81 - 100% of floor area surveyed under the risk-adjusted guidance,"Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+35,RC979,BEDFORD HOSPITAL SOUTH WING,BEDFORDSHIRE HOSPITALS NHS FOUNDATION TRUST,General acute hospital,2025-26,57523.0,1978.3,28663625.0,15153175.0,27974408.0,484088.0,403681854.0,high,Fund now. Risk of imminent failure or breach.,False,"Desktop exercise, Other; 1 - 20% of floor area surveyed under the risk-adjusted guidance","Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+36,RTD01,FREEMAN HOSPITAL,THE NEWCASTLE UPON TYNE HOSPITALS NHS FOUNDATION TRUST,Specialist hospital (acute only),2025-26,145482.0,1992.9,27052077.0,20679405.0,16786389.0,7482950.0,394294118.0,high,Fund now. Risk of imminent failure or breach.,False,Desktop exercise; 81 - 100% of floor area surveyed under the risk-adjusted guidance,"Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+37,R1HM0,ST BATHOLOMEWS HOSPITAL,BARTS HEALTH NHS TRUST,Specialist hospital (acute only),2025-26,80905.0,1989.1,27000000.0,15000000.0,3000000.0,2000000.0,338000000.0,high,Fund now. Risk of imminent failure or breach.,False,Desktop exercise; Rolling programme of floor area surveyed under the risk-adjusted guidance,"Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+38,RN707,DARENT VALLEY,DARTFORD AND GRAVESHAM NHS TRUST,General acute hospital,2025-26,63946.0,2000.6,23700000.0,0.0,0.0,2100000.0,239100000.0,high,Fund now. Risk of imminent failure or breach.,False,DHSC centre of best practice survey specification; 81 - 100% of floor area surveyed under the risk-adjusted guidance,"Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+39,RJ701,ST GEORGE'S HOSPITAL,ST GEORGE'S UNIVERSITY HOSPITALS NHS FOUNDATION TRUST,General acute hospital,2025-26,147941.0,1993.6,22828888.0,60631110.0,11414444.0,12843101.0,506485309.0,high,Fund now. Risk of imminent failure or breach.,False,Formal 6 facet survey; 0 of floor area surveyed under the risk-adjusted guidance,"Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+40,RVV09,QUEEN ELIZABETH THE QUEEN MOTHER HOSPITAL,EAST KENT HOSPITALS UNIVERSITY NHS FOUNDATION TRUST,General acute hospital,2025-26,52304.0,1984.4,22279569.0,14080959.0,16060130.0,9679683.0,320919469.0,high,Fund now. Risk of imminent failure or breach.,False,Formal 6 facet survey; 81 - 100% of floor area surveyed under the risk-adjusted guidance,"Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+41,RXQ02,STOKE MANDEVILLE HOSPITAL,BUCKINGHAMSHIRE HEALTHCARE NHS TRUST,General acute hospital,2025-26,109205.0,1995.8,21085400.0,21622560.0,39131389.0,5307690.0,380914708.0,high,Fund now. Risk of imminent failure or breach.,False,Partial 6 Facet Survey– Physical Condition (Building and M&E) and Statutory Compliance Audit (Fire etc); 81 - 100% of floor area surveyed under the risk-adjusted guidance,"Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+42,RTP04,EAST SURREY HOSPITAL,SURREY AND SUSSEX HEALTHCARE NHS TRUST,General acute hospital,2025-26,65337.0,1994.8,21007250.0,20282950.0,42898300.0,10520789.0,387521689.0,high,Fund now. Risk of imminent failure or breach.,False,"Formal 6 facet survey, Trust/Internal survey; Rolling programme of floor area surveyed under the risk-adjusted guidance","Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+43,RD130,ROYAL UNITED HOSPITAL,ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST,General acute hospital,2025-26,103225.0,1986.4,19690742.0,12810517.0,29849843.0,13494070.0,321343244.0,high,Fund now. Risk of imminent failure or breach.,False,"Formal 6 facet survey, Desktop exercise; 0 of floor area surveyed under the risk-adjusted guidance","Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+44,RVR50,EPSOM GENERAL HOSPITAL,EPSOM AND ST HELIER UNIVERSITY HOSPITALS NHS TRUST,General acute hospital,2025-26,44392.0,1982.8,18865600.0,12004046.0,10251739.0,304700.0,257480362.0,high,Fund now. Risk of imminent failure or breach.,False,Partial 6 Facet Survey– Physical Condition (Building and M&E) and Statutory Compliance Audit (Fire etc); Rolling programme of floor area surveyed under the risk-adjusted guidance,"Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+45,RNU33,WARNEFORD HOSPITAL,OXFORD HEALTH NHS FOUNDATION TRUST,Mental Health (including Specialist services),2025-26,16200.0,1950.7,18756187.0,3529069.0,2296255.0,138407.0,206409063.0,high,Fund now. Risk of imminent failure or breach.,False,Partial 6 Facet Survey– Physical Condition (Building and M&E) and Statutory Compliance Audit (Fire etc); 81 - 100% of floor area surveyed under the risk-adjusted guidance,"Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+46,RCD01,HARROGATE DISTRICT HOSPITAL,HARROGATE AND DISTRICT NHS FOUNDATION TRUST,General acute hospital,2025-26,51654.0,1983.0,17971778.0,4746190.0,8745844.0,2566224.0,218760452.0,high,Fund now. Risk of imminent failure or breach.,False,Formal 6 facet survey; 81 - 100% of floor area surveyed under the risk-adjusted guidance,"Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+47,RJC02,WARWICK HOSPITAL,SOUTH WARWICKSHIRE UNIVERSITY NHS FOUNDATION TRUST,General acute hospital,2025-26,48188.0,1988.8,17063503.0,2560278.0,9268982.0,12263269.0,211677375.0,high,Fund now. Risk of imminent failure or breach.,False,Formal 6 facet survey; 81 - 100% of floor area surveyed under the risk-adjusted guidance,"Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+48,RYEORS,OTHER REPORTABLE SITES,SOUTH CENTRAL AMBULANCE SERVICE NHS FOUNDATION TRUST,Other Reportable Site,2025-26,16234.0,1980.0,16810425.0,6107973.0,6271251.0,2787755.0,207866399.0,high,Fund now. Risk of imminent failure or breach.,False,Trust/Internal survey; Rolling programme of floor area surveyed under the risk-adjusted guidance,"Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+49,RAL27,NORTH MIDDLESEX HOSPITAL,ROYAL FREE LONDON NHS FOUNDATION TRUST,General acute hospital,2025-26,72236.0,1994.4,16600000.0,7710000.0,5275000.0,3764219.0,211154219.0,high,Fund now. Risk of imminent failure or breach.,False,Desktop exercise; 21 - 40% of floor area surveyed under the risk-adjusted guidance,"Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
+50,RQWG0,PRINCESS ALEXANDRA HOSPITAL,THE PRINCESS ALEXANDRA HOSPITAL NHS TRUST,General acute hospital,2025-26,56745.0,1984.0,15788346.0,24323796.0,14912428.0,9937273.0,294940773.0,high,Fund now. Risk of imminent failure or breach.,False,Other; 81 - 100% of floor area surveyed under the risk-adjusted guidance,"Prioritise works in your maintenance plan, taking account of: any legal duties and responsibilities 
+ relevant procurement legislation and regulations 
+ works which may impact health, safety or security 
+ works impacting the envelope of the building, electrical or mechanical services (heating) 
+ condition grading indicating the likelihood of failure 
+ risk assessment, including impact of element failure and the consequences of not addressing the need 
+ available resources 
+ When planning longer-term works, you should take account of the findings of regular maintenance cycles.",Good estate management for schools: Maintaining your estate — Prioritising maintenance works (https://www.gov.uk/guidance/good-estate-management-for-schools/maintaining-your-estate)
