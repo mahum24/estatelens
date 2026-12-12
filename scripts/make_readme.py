@@ -40,7 +40,7 @@ def build(report: dict) -> str:
 
     national = estate["national_high_risk_backlog_by_year"]
     first_year, last_year = list(national)[0], list(national)[-1]
-    growth = check["rates"]
+    growth = report["growth_rates"]
 
     realistic = [
         cell
@@ -231,12 +231,12 @@ def build(report: dict) -> str:
             "agrees to ship a runtime."
         )
         add("")
+    with_defect = images["coverage"]["survey"]["images_with_any_defect"]
     add(
         f"The survey domain is {survey['images']} photographs from "
-        f"{survey['groups']} distinct scenes, of which "
-        f"{survey['images_with_any_defect'] if 'images_with_any_defect' in survey else images['coverage']['survey']['images_with_any_defect']} "
-        "carry a defect — so image-level precision means something there, where in "
-        "the tunnel set every image is cracked."
+        f"{survey['groups']} distinct scenes, of which {with_defect} carry a defect "
+        "— so image-level precision means something there, where in the tunnel set "
+        "every image is cracked."
     )
     add("")
 

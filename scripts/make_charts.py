@@ -75,7 +75,7 @@ def backlog_growth(report: dict) -> None:
     axes[0].tick_params(axis="x", rotation=45)
     axes[0].legend(frameon=False, fontsize=8)
 
-    rates = report["simulator_check"]["rates"]
+    rates = report["growth_rates"]
     bands = list(rates)
     values = [(rates[b] - 1) * 100 for b in bands]
     axes[1].bar(bands, values, color=[colours[b] for b in bands])
@@ -156,6 +156,9 @@ def forecasting(report: dict) -> None:
         .sort_values()
     )
     colours = [ALERT if name == "persistence" else MUTED for name in pivot.index]
+    # Persistence and inflation land on the same number to the penny, which is
+    # itself the finding, so the baseline is drawn first wherever they tie.
+    pivot = pivot.sort_values(kind="stable")
     axes[0].barh(range(len(pivot)), pivot.to_numpy(), color=colours)
     axes[0].set_yticks(range(len(pivot)), pivot.index)
     axes[0].invert_yaxis()
@@ -170,20 +173,30 @@ def forecasting(report: dict) -> None:
         .mean()
         .unstack()
     )
+    hits = hits.reindex(populations)
     methods = list(hits.columns)
+    # The baseline is the one the eye should find first; everything else is a
+    # challenger and is drawn in the same muted tone so the comparison is with
+    # the baseline rather than between challengers.
+    shades = {"persistence": ALERT}
+    others = [ACCENT, WARM, MUTED, PALE]
+    for method in methods:
+        if method != "persistence":
+            shades[method] = others[len(shades) - 1] if len(shades) - 1 < len(others) else MUTED
     width = 0.8 / len(methods)
     for index, method in enumerate(methods):
         axes[1].bar(
-            np.arange(len(hits)) + index * width - 0.4,
+            np.arange(len(hits)) + index * width - 0.4 + width / 2,
             hits[method].to_numpy(),
             width,
             label=method,
-            color=ALERT if method == "persistence" else None,
+            color=shades[method],
         )
     axes[1].set_xticks(range(len(hits)), [p.replace(" ", "\n") for p in hits.index], fontsize=8)
     axes[1].set_ylabel("share of next year's worst decile found")
     axes[1].set_title("Finding the sites that matter", loc="left", fontsize=10)
-    axes[1].legend(frameon=False, fontsize=7, ncol=2)
+    axes[1].set_ylim(0, max(1.0, float(hits.to_numpy().max()) * 1.35))
+    axes[1].legend(frameon=False, fontsize=7, ncol=2, loc="upper center")
 
     figure.tight_layout()
     figure.savefig(REPORTS / "forecasting.png")
@@ -232,6 +245,7 @@ def budget(report: dict) -> None:
     axes[1].set_xlabel("annual budget (%)")
     axes[1].set_ylabel("sites still carrying high risk")
     axes[1].set_title("How many sites are left exposed", loc="left", fontsize=10)
+    axes[1].legend(frameon=False, fontsize=7)
 
     figure.tight_layout()
     figure.savefig(REPORTS / "budget.png")
@@ -253,7 +267,10 @@ def retrieval(report: dict) -> None:
 
     figure, axes = plt.subplots(1, 2, figsize=(10, 3.6))
     methods = report["retrieval"]["by_method"]
-    names = list(methods)
+    # The stronger retriever gets the stronger colour, whichever it turns out
+    # to be. Colouring by alphabetical order put the winner in the pale tone.
+    winner = report["retrieval"]["better_retriever"]
+    names = sorted(methods, key=lambda name: name != winner)
     measures = ["recall_at_1", "recall_at_5", "mean_reciprocal_rank"]
     width = 0.35
     for index, method in enumerate(names):
@@ -262,7 +279,7 @@ def retrieval(report: dict) -> None:
             [methods[method][m] for m in measures],
             width,
             label=method,
-            color=ACCENT if index == 0 else PALE,
+            color=ACCENT if method == winner else PALE,
         )
     axes[0].set_xticks(range(len(measures)), ["recall@1", "recall@5", "MRR"])
     axes[0].set_title("Finding the passage a question came from", loc="left", fontsize=10)

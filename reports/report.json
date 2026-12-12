@@ -1,0 +1,3596 @@
+{
+ "sources": {
+  "images": [
+   {
+    "name": "tunnel",
+    "url": "https://huggingface.co/datasets/shiweiluo99/tunnel-crack-segmentation-dataset",
+    "publisher": "Complex Tunnel Crack Dataset (CTCD), introduced in the CraSAM paper, Structural Control and Health Monitoring, 2025, doi 10.1155/stc/6269747",
+    "licence": "CC BY 4.0",
+    "note": "292 tunnel-lining images at 256x256 with hand-annotated pixel masks, collected from 52 highway tunnels by inspection vehicle."
+   },
+   {
+    "name": "survey",
+    "url": "https://huggingface.co/datasets/fcakyon/crack-instance-segmentation",
+    "publisher": "Crack_detection_experiment, exported from Roboflow Universe, universe.roboflow.com/palmdetection-1cjxw/crack_detection_experiment",
+    "licence": "CC BY 4.0",
+    "note": "433 photographs with instance polygons, handheld rather than vehicle-mounted, which is what makes it a second domain."
+   }
+  ],
+  "estate": {
+   "name": "eric",
+   "url": "https://digital.nhs.uk/data-and-information/publications/statistical/estates-returns-information-collection",
+   "publisher": "NHS England Digital, Estates Returns Information Collection",
+   "licence": "Open Government Licence v3.0",
+   "note": "Site-level returns, 231 columns, roughly 2,900 sites a year, nine years published. Carries cost to eradicate backlog by risk band, a ten-decade age profile, functional suitability, and fields stating how each figure was produced."
+  },
+  "guidance": {
+   "name": "good-estate-management-for-schools",
+   "url": "https://www.gov.uk/guidance/good-estate-management-for-schools",
+   "publisher": "Department for Education",
+   "licence": "Open Government Licence v3.0"
+  },
+  "checked_and_rejected": [
+   {
+    "name": "dfe-condition-data-collection",
+    "url": "https://www.gov.uk/guidance/condition-data-collection-2-cdc2-programme",
+    "publisher": "Department for Education",
+    "licence": "not open",
+    "note": "The obvious source for school estates, and the right market. Schools can download only their own data from the CDC portal; there is no bulk element-level release. Rejected because a reader cannot reproduce it."
+   },
+   {
+    "name": "codebrim",
+    "url": "https://zenodo.org/records/2620293",
+    "publisher": "CODEBRIM: COncrete DEfect BRidge IMage Dataset",
+    "licence": "non-commercial",
+    "note": "Multi-target defect labels on real bridge imagery, which is exactly the right shape. Rejected on the licence, and the archives are 8 to 12 GB."
+   },
+   {
+    "name": "bd3",
+    "url": "https://github.com/Praveenkottari/BD3-Dataset",
+    "publisher": "BD3 Building Defect Dataset, BuildSys '24, doi 10.1145/3671127.3698789",
+    "licence": "unclear",
+    "note": "Seven classes in a surveyor's own vocabulary \u2014 algae, spalling, peeling, staining, cracking \u2014 and the best fit of anything found. The source repository states no licence, the authoritative copy is behind a Kaggle account whose licence field could not be read, and the public mirror asserts CC BY 4.0 while its own text defers to the original. Rejected on the chain of title, not on the data."
+   },
+   {
+    "name": "sdnet2018",
+    "url": "https://digitalcommons.usu.edu/all_datasets/48",
+    "publisher": "Utah State University, doi 10.15142/T3TD19",
+    "licence": "CC BY 4.0",
+    "note": "56,092 labelled crops of decks, walls and pavements, and properly licensed. Rejected because the download returns 403 to anything that is not a browser, so `estatelens fetch` could not reproduce it."
+   }
+  ]
+ },
+ "images": {
+  "audit": {
+   "tunnel": {
+    "domain": "tunnel",
+    "images": 292,
+    "groups": 114,
+    "images_per_group_mean": 2.56140350877193,
+    "images_per_group_max": 7,
+    "groups_crossing_publisher_split": 14,
+    "images_in_crossing_groups": 52,
+    "examples": [
+     "1015",
+     "1017",
+     "1676",
+     "802",
+     "804"
+    ]
+   },
+   "survey": {
+    "domain": "survey",
+    "images": 363,
+    "groups": 363,
+    "images_per_group_mean": 1.0,
+    "images_per_group_max": 1,
+    "groups_crossing_publisher_split": 0,
+    "images_in_crossing_groups": 0,
+    "examples": []
+   }
+  },
+  "coverage": {
+   "tunnel": {
+    "domain": "tunnel",
+    "images": 292,
+    "images_with_any_defect": 292,
+    "defect_pixel_share_mean": 0.012418146002782534,
+    "defect_pixel_share_median": 0.01093292236328125
+   },
+   "survey": {
+    "domain": "survey",
+    "images": 363,
+    "images_with_any_defect": 198,
+    "defect_pixel_share_mean": 0.050864395688059574,
+    "defect_pixel_share_median": 0.024505615234375
+   }
+  }
+ },
+ "vision": {
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "domains": [
+   "survey",
+   "tunnel"
+  ],
+  "cells": [
+   {
+    "method": "filter bank",
+    "trained_on": "survey",
+    "tested_on": "survey",
+    "dice": 0.14720655111680317,
+    "iou": 0.08778419279276702,
+    "pixel_precision": 0.12307981883460895,
+    "pixel_recall": 0.34053465707638564,
+    "image_recall": 1.0,
+    "image_precision": 0.5902140672782875
+   },
+   {
+    "method": "filter bank",
+    "trained_on": "survey",
+    "tested_on": "tunnel",
+    "dice": 0.25657309954034174,
+    "iou": 0.1602851420114241,
+    "pixel_precision": 0.1229309066702202,
+    "pixel_recall": 0.5354996555529228,
+    "image_recall": 0.9925925925925926,
+    "image_precision": 1.0
+   },
+   {
+    "method": "filter bank",
+    "trained_on": "tunnel",
+    "tested_on": "survey",
+    "dice": 0.14493819391136956,
+    "iou": 0.08622750974360231,
+    "pixel_precision": 0.13902537712348248,
+    "pixel_recall": 0.2854362269705257,
+    "image_recall": 1.0,
+    "image_precision": 0.5902140672782875
+   },
+   {
+    "method": "filter bank",
+    "trained_on": "tunnel",
+    "tested_on": "tunnel",
+    "dice": 0.27523341261664674,
+    "iou": 0.17477966869641745,
+    "pixel_precision": 0.1604831373487394,
+    "pixel_recall": 0.45259479602861497,
+    "image_recall": 0.9888888888888888,
+    "image_precision": 1.0
+   },
+   {
+    "method": "u-net",
+    "trained_on": "survey",
+    "tested_on": "survey",
+    "dice": 0.3826742222522786,
+    "iou": 0.3055658286146154,
+    "pixel_precision": 0.6631391231545455,
+    "pixel_recall": 0.3997052084590152,
+    "image_recall": 0.9259837177747624,
+    "image_precision": 0.6359666250130168
+   },
+   {
+    "method": "u-net",
+    "trained_on": "survey",
+    "tested_on": "tunnel",
+    "dice": 0.041873074348203,
+    "iou": 0.023934569180775838,
+    "pixel_precision": 0.2608636505838052,
+    "pixel_recall": 0.043571088012059334,
+    "image_recall": 0.2148148148148148,
+    "image_precision": 1.0
+   },
+   {
+    "method": "u-net",
+    "trained_on": "tunnel",
+    "tested_on": "survey",
+    "dice": 0.21409952584273825,
+    "iou": 0.1397748716536586,
+    "pixel_precision": 0.137871260820704,
+    "pixel_recall": 0.4376802001103572,
+    "image_recall": 1.0,
+    "image_precision": 0.5902140672782875
+   },
+   {
+    "method": "u-net",
+    "trained_on": "tunnel",
+    "tested_on": "tunnel",
+    "dice": 0.503666621791676,
+    "iou": 0.3490460722875157,
+    "pixel_precision": 0.43147602943413227,
+    "pixel_recall": 0.6689237337421989,
+    "image_recall": 0.9925925925925926,
+    "image_precision": 1.0
+   }
+  ],
+  "in_domain_dice": {
+   "filter bank": 0.21121998186672497,
+   "u-net": 0.44317042202197726
+  },
+  "cross_domain_dice": {
+   "filter bank": 0.20075564672585566,
+   "u-net": 0.12798630009547063
+  },
+  "cross_domain_drop": {
+   "filter bank": 0.010464335140869307,
+   "u-net": 0.31518412192650663
+  },
+  "best_in_domain": "u-net",
+  "parameters": {
+   "filter bank": 0,
+   "u-net": 271693
+  },
+  "seconds_per_image": {
+   "filter bank": 0.02859901206974719,
+   "u-net": 0.03842955186855121
+  },
+  "network_gain_in_domain": 0.2319504401552523,
+  "network_gain_across_domains": -0.07276934663038503
+ },
+ "estate": {
+  "years": [
+   "2015-16",
+   "2016-17",
+   "2017-18",
+   "2018-19",
+   "2019-20",
+   "2020-21",
+   "2021-22",
+   "2022-23",
+   "2023-24",
+   "2024-25",
+   "2025-26"
+  ],
+  "per_year": [
+   {
+    "year": "2015-16",
+    "columns_in_file": 112,
+    "rows": 1214,
+    "fields_found": [
+     "backlog_high",
+     "backlog_low",
+     "backlog_moderate",
+     "backlog_significant",
+     "floor_area",
+     "occupied_area",
+     "postcode",
+     "site_code",
+     "site_name",
+     "site_type",
+     "unsuitable"
+    ],
+    "fields_missing": [
+     "backlog_investment",
+     "backlog_method",
+     "maintenance_spend",
+     "surveyed_share",
+     "trust_code",
+     "trust_name",
+     "trust_type"
+    ],
+    "age_bands_found": 9
+   },
+   {
+    "year": "2016-17",
+    "columns_in_file": 128,
+    "rows": 1213,
+    "fields_found": [
+     "backlog_high",
+     "backlog_low",
+     "backlog_moderate",
+     "backlog_significant",
+     "floor_area",
+     "maintenance_spend",
+     "occupied_area",
+     "postcode",
+     "site_code",
+     "site_name",
+     "site_type",
+     "trust_code",
+     "trust_name",
+     "trust_type",
+     "unsuitable"
+    ],
+    "fields_missing": [
+     "backlog_investment",
+     "backlog_method",
+     "surveyed_share"
+    ],
+    "age_bands_found": 9
+   },
+   {
+    "year": "2017-18",
+    "columns_in_file": 98,
+    "rows": 1159,
+    "fields_found": [
+     "backlog_high",
+     "backlog_low",
+     "backlog_moderate",
+     "backlog_significant",
+     "floor_area",
+     "maintenance_spend",
+     "occupied_area",
+     "postcode",
+     "site_code",
+     "site_name",
+     "site_type",
+     "trust_code",
+     "trust_name",
+     "trust_type",
+     "unsuitable"
+    ],
+    "fields_missing": [
+     "backlog_investment",
+     "backlog_method",
+     "surveyed_share"
+    ],
+    "age_bands_found": 0
+   },
+   {
+    "year": "2018-19",
+    "columns_in_file": 124,
+    "rows": 1138,
+    "fields_found": [
+     "backlog_high",
+     "backlog_low",
+     "backlog_moderate",
+     "backlog_significant",
+     "floor_area",
+     "maintenance_spend",
+     "occupied_area",
+     "postcode",
+     "site_code",
+     "site_name",
+     "site_type",
+     "trust_code",
+     "trust_name",
+     "trust_type",
+     "unsuitable"
+    ],
+    "fields_missing": [
+     "backlog_investment",
+     "backlog_method",
+     "surveyed_share"
+    ],
+    "age_bands_found": 0
+   },
+   {
+    "year": "2019-20",
+    "columns_in_file": 165,
+    "rows": 1261,
+    "fields_found": [
+     "backlog_high",
+     "backlog_low",
+     "backlog_moderate",
+     "backlog_significant",
+     "floor_area",
+     "maintenance_spend",
+     "postcode",
+     "site_code",
+     "site_name",
+     "site_type",
+     "trust_code",
+     "trust_name",
+     "trust_type",
+     "unsuitable"
+    ],
+    "fields_missing": [
+     "backlog_investment",
+     "backlog_method",
+     "occupied_area",
+     "surveyed_share"
+    ],
+    "age_bands_found": 9
+   },
+   {
+    "year": "2020-21",
+    "columns_in_file": 172,
+    "rows": 1235,
+    "fields_found": [
+     "backlog_high",
+     "backlog_low",
+     "backlog_method",
+     "backlog_moderate",
+     "backlog_significant",
+     "floor_area",
+     "maintenance_spend",
+     "postcode",
+     "site_code",
+     "site_name",
+     "site_type",
+     "trust_code",
+     "trust_name",
+     "trust_type",
+     "unsuitable"
+    ],
+    "fields_missing": [
+     "backlog_investment",
+     "occupied_area",
+     "surveyed_share"
+    ],
+    "age_bands_found": 9
+   },
+   {
+    "year": "2021-22",
+    "columns_in_file": 170,
+    "rows": 2858,
+    "fields_found": [
+     "backlog_high",
+     "backlog_investment",
+     "backlog_low",
+     "backlog_method",
+     "backlog_moderate",
+     "backlog_significant",
+     "floor_area",
+     "maintenance_spend",
+     "occupied_area",
+     "postcode",
+     "site_code",
+     "site_name",
+     "site_type",
+     "surveyed_share",
+     "trust_code",
+     "trust_name",
+     "trust_type",
+     "unsuitable"
+    ],
+    "fields_missing": [],
+    "age_bands_found": 9
+   },
+   {
+    "year": "2022-23",
+    "columns_in_file": 212,
+    "rows": 2849,
+    "fields_found": [
+     "backlog_high",
+     "backlog_investment",
+     "backlog_low",
+     "backlog_method",
+     "backlog_moderate",
+     "backlog_significant",
+     "floor_area",
+     "maintenance_spend",
+     "occupied_area",
+     "postcode",
+     "site_code",
+     "site_name",
+     "site_type",
+     "surveyed_share",
+     "trust_code",
+     "trust_name",
+     "trust_type",
+     "unsuitable"
+    ],
+    "fields_missing": [],
+    "age_bands_found": 9
+   },
+   {
+    "year": "2023-24",
+    "columns_in_file": 215,
+    "rows": 2869,
+    "fields_found": [
+     "backlog_high",
+     "backlog_investment",
+     "backlog_low",
+     "backlog_method",
+     "backlog_moderate",
+     "backlog_significant",
+     "floor_area",
+     "maintenance_spend",
+     "postcode",
+     "site_code",
+     "site_name",
+     "site_type",
+     "surveyed_share",
+     "trust_name",
+     "trust_type",
+     "unsuitable"
+    ],
+    "fields_missing": [
+     "occupied_area",
+     "trust_code"
+    ],
+    "age_bands_found": 9
+   },
+   {
+    "year": "2024-25",
+    "columns_in_file": 227,
+    "rows": 2901,
+    "fields_found": [
+     "backlog_high",
+     "backlog_investment",
+     "backlog_low",
+     "backlog_method",
+     "backlog_moderate",
+     "backlog_significant",
+     "floor_area",
+     "maintenance_spend",
+     "occupied_area",
+     "postcode",
+     "site_code",
+     "site_name",
+     "site_type",
+     "surveyed_share",
+     "trust_code",
+     "trust_name",
+     "trust_type",
+     "unsuitable"
+    ],
+    "fields_missing": [],
+    "age_bands_found": 10
+   },
+   {
+    "year": "2025-26",
+    "columns_in_file": 231,
+    "rows": 2923,
+    "fields_found": [
+     "backlog_high",
+     "backlog_investment",
+     "backlog_low",
+     "backlog_method",
+     "backlog_moderate",
+     "backlog_significant",
+     "floor_area",
+     "maintenance_spend",
+     "occupied_area",
+     "postcode",
+     "site_code",
+     "site_name",
+     "site_type",
+     "surveyed_share",
+     "trust_code",
+     "trust_name",
+     "trust_type",
+     "unsuitable"
+    ],
+    "fields_missing": [],
+    "age_bands_found": 10
+   }
+  ],
+  "rows": 21620,
+  "aggregate_rows_dropped": 514,
+  "rows_after_cleaning": 21106,
+  "site_types_before_tidying": 23,
+  "site_types_after_tidying": 14,
+  "sites_per_year": {
+   "2015-16": 1045,
+   "2016-17": 1041,
+   "2017-18": 986,
+   "2018-19": 1138,
+   "2019-20": 1261,
+   "2020-21": 1235,
+   "2021-22": 2858,
+   "2022-23": 2849,
+   "2023-24": 2869,
+   "2024-25": 2901,
+   "2025-26": 2923
+  },
+  "sites": 3677,
+  "rows_with_backlog_and_area": 15934,
+  "unit_change_detected": {
+   "2015-16": false,
+   "2016-17": false,
+   "2017-18": false,
+   "2018-19": false,
+   "2019-20": false,
+   "2020-21": false,
+   "2021-22": false,
+   "2022-23": false,
+   "2023-24": true,
+   "2024-25": true,
+   "2025-26": true
+  },
+  "backlog_method_counts": {
+   "Not Applicable": 5350,
+   "Formal 6 facet survey": 3986,
+   "Desktop exercise": 1949,
+   "Partial 6 Facet Survey\u2013 Physical Condition (Building and M&E) and Statutory Compliance Audit (Fire etc)": 1156,
+   "Trust/Internal survey": 867,
+   "No review undertaken": 501,
+   "Formal 6 facet survey, Desktop exercise": 364,
+   "Partial 6 Facet Survey\u00e2\u20ac\u201c Physical Condition (Building and M&E) and Statutory Compliance Audit (Fire etc)": 286
+  },
+  "zero_backlog_share": 0.1663110330111711,
+  "national_high_risk_backlog_by_year": {
+   "2015-16": 755019671.0,
+   "2016-17": 924286960.0,
+   "2017-18": 1013868055.0,
+   "2018-19": 1094967416.0,
+   "2019-20": 1505317723.0,
+   "2020-21": 1576947043.0,
+   "2021-22": 1804578212.0,
+   "2022-23": 2363023974.0,
+   "2023-24": 2744995981.0,
+   "2024-25": 3506875555.0,
+   "2025-26": 3708669200.0
+  }
+ },
+ "deterioration": {
+  "origins": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "years_tested": 6,
+  "populations": {
+   "all sites": {
+    "mean_rows_per_year": 1610.1666666666667,
+    "by_method": {
+     "gradient boosting": {
+      "mean_absolute_error": 932121.1078,
+      "median_absolute_error": 17.2009,
+      "top_decile_hit_rate": 0.7703,
+      "correlation": 0.7883
+     },
+     "gradient boosting on the change": {
+      "mean_absolute_error": 926456.9349,
+      "median_absolute_error": 21.0805,
+      "top_decile_hit_rate": 0.7686,
+      "correlation": 0.8414
+     },
+     "inflation": {
+      "mean_absolute_error": 544732.1697,
+      "median_absolute_error": 0.0,
+      "top_decile_hit_rate": 0.8266,
+      "correlation": 0.9002
+     },
+     "persistence": {
+      "mean_absolute_error": 544732.1697,
+      "median_absolute_error": 0.0,
+      "top_decile_hit_rate": 0.8266,
+      "correlation": 0.9002
+     },
+     "trend": {
+      "mean_absolute_error": 837036.914,
+      "median_absolute_error": 0.0,
+      "top_decile_hit_rate": 0.7841,
+      "correlation": 0.8497
+     }
+    },
+    "baseline": "persistence",
+    "baseline_median_error": 0.0,
+    "baseline_hit_rate": 0.8265971597569997,
+    "years_each_method_beat_the_baseline": {
+     "gradient boosting": 0,
+     "gradient boosting on the change": 0,
+     "inflation": 0,
+     "trend": 0
+    },
+    "years_each_method_tied_the_baseline": {
+     "gradient boosting": 0,
+     "gradient boosting on the change": 0,
+     "inflation": 6,
+     "trend": 6
+    },
+    "beats_baseline_on_money": [],
+    "beats_baseline_on_ranking": [],
+    "anything_beat_the_baseline": false,
+    "friedman": {
+     "statistic": 22.666666666666657,
+     "p_value": 0.00014759659585790143
+    }
+   },
+   "reporting a backlog": {
+    "mean_rows_per_year": 583.6666666666666,
+    "by_method": {
+     "gradient boosting": {
+      "mean_absolute_error": 2469876.8695,
+      "median_absolute_error": 96560.5736,
+      "top_decile_hit_rate": 0.6935,
+      "correlation": 0.7811
+     },
+     "gradient boosting on the change": {
+      "mean_absolute_error": 2450794.9979,
+      "median_absolute_error": 95508.0278,
+      "top_decile_hit_rate": 0.6776,
+      "correlation": 0.8373
+     },
+     "inflation": {
+      "mean_absolute_error": 1413875.0805,
+      "median_absolute_error": 39077.5833,
+      "top_decile_hit_rate": 0.7958,
+      "correlation": 0.8973
+     },
+     "persistence": {
+      "mean_absolute_error": 1413875.0805,
+      "median_absolute_error": 39077.5833,
+      "top_decile_hit_rate": 0.7958,
+      "correlation": 0.8973
+     },
+     "trend": {
+      "mean_absolute_error": 2200160.4574,
+      "median_absolute_error": 77085.0,
+      "top_decile_hit_rate": 0.7299,
+      "correlation": 0.8449
+     }
+    },
+    "baseline": "persistence",
+    "baseline_median_error": 39077.583333333336,
+    "baseline_hit_rate": 0.7957613791517327,
+    "years_each_method_beat_the_baseline": {
+     "gradient boosting": 0,
+     "gradient boosting on the change": 0,
+     "inflation": 0,
+     "trend": 0
+    },
+    "years_each_method_tied_the_baseline": {
+     "gradient boosting": 0,
+     "gradient boosting on the change": 0,
+     "inflation": 6,
+     "trend": 0
+    },
+    "beats_baseline_on_money": [],
+    "beats_baseline_on_ranking": [],
+    "anything_beat_the_baseline": false,
+    "friedman": {
+     "statistic": 21.192982456140342,
+     "p_value": 0.00028995388755643077
+    }
+   },
+   "where the figure moved": {
+    "mean_rows_per_year": 609.0,
+    "by_method": {
+     "gradient boosting": {
+      "mean_absolute_error": 2321981.1712,
+      "median_absolute_error": 101298.3174,
+      "top_decile_hit_rate": 0.6695,
+      "correlation": 0.788
+     },
+     "gradient boosting on the change": {
+      "mean_absolute_error": 2302211.1216,
+      "median_absolute_error": 102216.8373,
+      "top_decile_hit_rate": 0.6694,
+      "correlation": 0.8379
+     },
+     "inflation": {
+      "mean_absolute_error": 1426069.2706,
+      "median_absolute_error": 68330.1667,
+      "top_decile_hit_rate": 0.7863,
+      "correlation": 0.8954
+     },
+     "persistence": {
+      "mean_absolute_error": 1426069.2706,
+      "median_absolute_error": 68330.1667,
+      "top_decile_hit_rate": 0.7863,
+      "correlation": 0.8954
+     },
+     "trend": {
+      "mean_absolute_error": 2098740.8475,
+      "median_absolute_error": 91268.0833,
+      "top_decile_hit_rate": 0.7354,
+      "correlation": 0.8447
+     }
+    },
+    "baseline": "persistence",
+    "baseline_median_error": 68330.16666666667,
+    "baseline_hit_rate": 0.7863175289530356,
+    "years_each_method_beat_the_baseline": {
+     "gradient boosting": 0,
+     "gradient boosting on the change": 1,
+     "inflation": 0,
+     "trend": 0
+    },
+    "years_each_method_tied_the_baseline": {
+     "gradient boosting": 0,
+     "gradient boosting on the change": 0,
+     "inflation": 6,
+     "trend": 0
+    },
+    "beats_baseline_on_money": [],
+    "beats_baseline_on_ranking": [],
+    "anything_beat_the_baseline": false,
+    "friedman": {
+     "statistic": 15.298245614035087,
+     "p_value": 0.0041209774409497
+    }
+   }
+  },
+  "headline": {
+   "question": "on the sites whose figure actually moved, did anything beat simply repeating last year's number?",
+   "answer": false,
+   "beat_it_on_money": [],
+   "beat_it_on_ranking": []
+  }
+ },
+ "growth_rates": {
+  "high": 1.1725354532372652,
+  "significant": 1.147955076384606,
+  "moderate": 1.1465447861665603,
+  "low": 1.0669693696213627
+ },
+ "simulator_check": {
+  "fitted_up_to": 2020,
+  "rates": {
+   "high": 1.1587020317198524,
+   "significant": 1.14689638114397,
+   "moderate": 1.1947050034601834,
+   "low": 1.022053394255769
+  },
+  "cohort_sites": 1088,
+  "years_checked": [
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "median_absolute_relative_error": 0.0974463361950483,
+  "worst_relative_error": 0.5782643359948134,
+  "by_band": {
+   "high": 0.0964350438265572,
+   "low": 0.11528095445448272,
+   "moderate": 0.36436798763197537,
+   "significant": 0.034678264683515474
+  },
+  "note": "the simulator carries no spending at all, so it was expected to run above the observed totals. It runs below them in four of the five years instead: the real high-risk backlog grew faster after 2020 than the rate fitted on 2015-2020, by more than the capital programme cleared. The rate used here is therefore conservative, and every policy comparison built on it understates the cost of deferring work.",
+  "detail": [
+   {
+    "year": 2021,
+    "band": "high",
+    "sites_in_cohort": 1153,
+    "simulated": 1775515703.4274712,
+    "observed": 1698394115.0,
+    "relative_error": 0.04540853488971914
+   },
+   {
+    "year": 2021,
+    "band": "significant",
+    "sites_in_cohort": 1153,
+    "simulated": 3350042518.0670652,
+    "observed": 3237762532.0,
+    "relative_error": 0.034678264683515474
+   },
+   {
+    "year": 2021,
+    "band": "moderate",
+    "sites_in_cohort": 1153,
+    "simulated": 3975185322.2205787,
+    "observed": 3497017535.0,
+    "relative_error": 0.13673588491759697
+   },
+   {
+    "year": 2021,
+    "band": "low",
+    "sites_in_cohort": 1153,
+    "simulated": 1119084618.0124745,
+    "observed": 1040139016.0,
+    "relative_error": 0.07589908733168273
+   },
+   {
+    "year": 2022,
+    "band": "high",
+    "sites_in_cohort": 1133,
+    "simulated": 2038428805.1328232,
+    "observed": 2255984798.0,
+    "relative_error": -0.0964350438265572
+   },
+   {
+    "year": 2022,
+    "band": "significant",
+    "sites_in_cohort": 1133,
+    "simulated": 3801863303.8219748,
+    "observed": 3587443449.0,
+    "relative_error": 0.059769542815161114
+   },
+   {
+    "year": 2022,
+    "band": "moderate",
+    "sites_in_cohort": 1133,
+    "simulated": 4739165778.528865,
+    "observed": 3705970585.0,
+    "relative_error": 0.27879206535279744
+   },
+   {
+    "year": 2022,
+    "band": "low",
+    "sites_in_cohort": 1133,
+    "simulated": 1128255999.8810241,
+    "observed": 1155935183.0,
+    "relative_error": -0.023945272646810577
+   },
+   {
+    "year": 2023,
+    "band": "high",
+    "sites_in_cohort": 1117,
+    "simulated": 2357860333.5368795,
+    "observed": 2585493814.0,
+    "relative_error": -0.08804255466809656
+   },
+   {
+    "year": 2023,
+    "band": "significant",
+    "sites_in_cohort": 1117,
+    "simulated": 4333429498.195109,
+    "observed": 4424721888.0,
+    "relative_error": -0.020632345289876584
+   },
+   {
+    "year": 2023,
+    "band": "moderate",
+    "sites_in_cohort": 1117,
+    "simulated": 5640498574.731529,
+    "observed": 4134147551.0,
+    "relative_error": 0.36436798763197537
+   },
+   {
+    "year": 2023,
+    "band": "low",
+    "sites_in_cohort": 1117,
+    "simulated": 1148827496.5780363,
+    "observed": 1298522398.0,
+    "relative_error": -0.11528095445448272
+   },
+   {
+    "year": 2024,
+    "band": "high",
+    "sites_in_cohort": 1089,
+    "simulated": 2725816882.063389,
+    "observed": 3322104275.0,
+    "relative_error": -0.17949087192231833
+   },
+   {
+    "year": 2024,
+    "band": "significant",
+    "sites_in_cohort": 1089,
+    "simulated": 4935395008.584131,
+    "observed": 5075054193.0,
+    "relative_error": -0.027518757259479134
+   },
+   {
+    "year": 2024,
+    "band": "moderate",
+    "sites_in_cohort": 1089,
+    "simulated": 6703910438.105898,
+    "observed": 4539617931.0,
+    "relative_error": 0.47675653325942813
+   },
+   {
+    "year": 2024,
+    "band": "low",
+    "sites_in_cohort": 1089,
+    "simulated": 1152131827.4766674,
+    "observed": 1495062584.0,
+    "relative_error": -0.2293755192547395
+   },
+   {
+    "year": 2025,
+    "band": "high",
+    "sites_in_cohort": 1088,
+    "simulated": 3156112274.7055864,
+    "observed": 3500791948.0,
+    "relative_error": -0.09845762856353941
+   },
+   {
+    "year": 2025,
+    "band": "significant",
+    "sites_in_cohort": 1088,
+    "simulated": 5651669757.357969,
+    "observed": 5455310034.0,
+    "relative_error": 0.035994237199016225
+   },
+   {
+    "year": 2025,
+    "band": "moderate",
+    "sites_in_cohort": 1088,
+    "simulated": 8003287165.755298,
+    "observed": 5070942163.0,
+    "relative_error": 0.5782643359948134
+   },
+   {
+    "year": 2025,
+    "band": "low",
+    "sites_in_cohort": 1088,
+    "simulated": 1177374360.917225,
+    "observed": 1634560385.0,
+    "relative_error": -0.2796996845624489
+   }
+  ]
+ },
+ "prioritisation": {
+  "horizon": 5,
+  "budget_shares": [
+   0.05,
+   0.1,
+   0.25,
+   0.5,
+   1.0
+  ],
+  "mobilisation_costs": [
+   0.0,
+   50000.0
+  ],
+  "sites": 2049,
+  "cells": [
+   {
+    "budget_share": 0.05,
+    "mobilisation": 0.0,
+    "weighting": "as published",
+    "best_policy": "by avoided growth",
+    "tied_for_best": [
+     "by avoided growth",
+     "by risk band",
+     "worst site first"
+    ],
+    "best_weighted_left": 139947265160.74634,
+    "doing_nothing_leaves": 155275033823.53156,
+    "worst_sensible_rule_leaves": 150498997345.38208,
+    "sites_left_exposed_best": 550.0,
+    "by_policy": {
+     "by avoided growth": {
+      "weighted_backlog_left": 139947265161.0,
+      "high_risk_left": 6686772591.0,
+      "sites_still_carrying_high_risk": 550.0,
+      "peak_weighted_exposure": 139947265161.0,
+      "spent": 927167300.0,
+      "site_visits": 205.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "by risk band": {
+      "weighted_backlog_left": 139947265161.0,
+      "high_risk_left": 6686772591.0,
+      "sites_still_carrying_high_risk": 550.0,
+      "peak_weighted_exposure": 139947265161.0,
+      "spent": 927167300.0,
+      "site_visits": 205.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "cheapest items first": {
+      "weighted_backlog_left": 150498997345.0,
+      "high_risk_left": 8024606581.0,
+      "sites_still_carrying_high_risk": 217.0,
+      "peak_weighted_exposure": 150498997345.0,
+      "spent": 927167300.0,
+      "site_visits": 2427.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "do nothing": {
+      "weighted_backlog_left": 155275033824.0,
+      "high_risk_left": 8219549457.0,
+      "sites_still_carrying_high_risk": 750.0,
+      "peak_weighted_exposure": 155275033824.0,
+      "spent": 0.0,
+      "site_visits": 0.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "random": {
+      "weighted_backlog_left": 149883254057.0,
+      "high_risk_left": 7962751259.0,
+      "sites_still_carrying_high_risk": 716.0,
+      "peak_weighted_exposure": 149883254057.0,
+      "spent": 927167300.0,
+      "site_visits": 208.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "worst backlog per m2": {
+      "weighted_backlog_left": 142410617520.0,
+      "high_risk_left": 7002324199.0,
+      "sites_still_carrying_high_risk": 743.0,
+      "peak_weighted_exposure": 142410617520.0,
+      "spent": 927167300.0,
+      "site_visits": 30.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "worst site first": {
+      "weighted_backlog_left": 139947265161.0,
+      "high_risk_left": 6686772591.0,
+      "sites_still_carrying_high_risk": 750.0,
+      "peak_weighted_exposure": 139947265161.0,
+      "spent": 927167300.0,
+      "site_visits": 5.0,
+      "spent_on_mobilisation": 0.0
+     }
+    }
+   },
+   {
+    "budget_share": 0.05,
+    "mobilisation": 0.0,
+    "weighting": "flat",
+    "best_policy": "by avoided growth",
+    "tied_for_best": [
+     "by avoided growth",
+     "worst site first"
+    ],
+    "best_weighted_left": 32587172142.28503,
+    "doing_nothing_leaves": 34119949008.563553,
+    "worst_sensible_rule_leaves": 32763697887.85773,
+    "sites_left_exposed_best": 550.0,
+    "by_policy": {
+     "by avoided growth": {
+      "weighted_backlog_left": 32587172142.0,
+      "high_risk_left": 6686772591.0,
+      "sites_still_carrying_high_risk": 550.0,
+      "peak_weighted_exposure": 32587172142.0,
+      "spent": 927167300.0,
+      "site_visits": 205.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "by risk band": {
+      "weighted_backlog_left": 32701765111.0,
+      "high_risk_left": 7901634214.0,
+      "sites_still_carrying_high_risk": 717.0,
+      "peak_weighted_exposure": 32701765111.0,
+      "spent": 927167300.0,
+      "site_visits": 94.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "cheapest items first": {
+      "weighted_backlog_left": 32763697888.0,
+      "high_risk_left": 8024606581.0,
+      "sites_still_carrying_high_risk": 217.0,
+      "peak_weighted_exposure": 32763697888.0,
+      "spent": 927167300.0,
+      "site_visits": 2427.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "do nothing": {
+      "weighted_backlog_left": 34119949009.0,
+      "high_risk_left": 8219549457.0,
+      "sites_still_carrying_high_risk": 750.0,
+      "peak_weighted_exposure": 34119949009.0,
+      "spent": 0.0,
+      "site_visits": 0.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "random": {
+      "weighted_backlog_left": 32705117635.0,
+      "high_risk_left": 7962751259.0,
+      "sites_still_carrying_high_risk": 716.0,
+      "peak_weighted_exposure": 32705117635.0,
+      "spent": 927167300.0,
+      "site_visits": 208.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "worst backlog per m2": {
+      "weighted_backlog_left": 32644930233.0,
+      "high_risk_left": 7002324199.0,
+      "sites_still_carrying_high_risk": 743.0,
+      "peak_weighted_exposure": 32644930233.0,
+      "spent": 927167300.0,
+      "site_visits": 30.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "worst site first": {
+      "weighted_backlog_left": 32587172142.0,
+      "high_risk_left": 6686772591.0,
+      "sites_still_carrying_high_risk": 750.0,
+      "peak_weighted_exposure": 32587172142.0,
+      "spent": 927167300.0,
+      "site_visits": 5.0,
+      "spent_on_mobilisation": 0.0
+     }
+    }
+   },
+   {
+    "budget_share": 0.05,
+    "mobilisation": 0.0,
+    "weighting": "steep",
+    "best_policy": "worst site first",
+    "tied_for_best": [
+     "by avoided growth",
+     "by risk band",
+     "worst site first"
+    ],
+    "best_weighted_left": 388626161001.04675,
+    "doing_nothing_leaves": 449937235652.1876,
+    "worst_sensible_rule_leaves": 437700590097.7575,
+    "sites_left_exposed_best": 750.0,
+    "by_policy": {
+     "by avoided growth": {
+      "weighted_backlog_left": 388626161001.0,
+      "high_risk_left": 6686772591.0,
+      "sites_still_carrying_high_risk": 550.0,
+      "peak_weighted_exposure": 388626161001.0,
+      "spent": 927167300.0,
+      "site_visits": 205.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "by risk band": {
+      "weighted_backlog_left": 388626161001.0,
+      "high_risk_left": 6686772591.0,
+      "sites_still_carrying_high_risk": 550.0,
+      "peak_weighted_exposure": 388626161001.0,
+      "spent": 927167300.0,
+      "site_visits": 205.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "cheapest items first": {
+      "weighted_backlog_left": 437700590098.0,
+      "high_risk_left": 8024606581.0,
+      "sites_still_carrying_high_risk": 217.0,
+      "peak_weighted_exposure": 437700590098.0,
+      "spent": 927167300.0,
+      "site_visits": 2427.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "do nothing": {
+      "weighted_backlog_left": 449937235652.0,
+      "high_risk_left": 8219549457.0,
+      "sites_still_carrying_high_risk": 750.0,
+      "peak_weighted_exposure": 449937235652.0,
+      "spent": 0.0,
+      "site_visits": 0.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "random": {
+      "weighted_backlog_left": 435579008260.0,
+      "high_risk_left": 7962751259.0,
+      "sites_still_carrying_high_risk": 716.0,
+      "peak_weighted_exposure": 435579008260.0,
+      "spent": 927167300.0,
+      "site_visits": 208.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "worst backlog per m2": {
+      "weighted_backlog_left": 400045361199.0,
+      "high_risk_left": 7002324199.0,
+      "sites_still_carrying_high_risk": 743.0,
+      "peak_weighted_exposure": 400045361199.0,
+      "spent": 927167300.0,
+      "site_visits": 30.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "worst site first": {
+      "weighted_backlog_left": 388626161001.0,
+      "high_risk_left": 6686772591.0,
+      "sites_still_carrying_high_risk": 750.0,
+      "peak_weighted_exposure": 388626161001.0,
+      "spent": 927167300.0,
+      "site_visits": 5.0,
+      "spent_on_mobilisation": 0.0
+     }
+    }
+   },
+   {
+    "budget_share": 0.05,
+    "mobilisation": 50000.0,
+    "weighting": "as published",
+    "best_policy": "worst site first",
+    "tied_for_best": [
+     "worst site first"
+    ],
+    "best_weighted_left": 139951398117.29654,
+    "doing_nothing_leaves": 155275033823.53156,
+    "worst_sensible_rule_leaves": 151294722734.08136,
+    "sites_left_exposed_best": 750.0,
+    "by_policy": {
+     "by avoided growth": {
+      "weighted_backlog_left": 140131824854.0,
+      "high_risk_left": 6705228560.0,
+      "sites_still_carrying_high_risk": 550.0,
+      "peak_weighted_exposure": 140131824854.0,
+      "spent": 927167300.0,
+      "site_visits": 205.0,
+      "spent_on_mobilisation": 10250000.0
+     },
+     "by risk band": {
+      "weighted_backlog_left": 140131824854.0,
+      "high_risk_left": 6705228560.0,
+      "sites_still_carrying_high_risk": 550.0,
+      "peak_weighted_exposure": 140131824854.0,
+      "spent": 927167300.0,
+      "site_visits": 205.0,
+      "spent_on_mobilisation": 10250000.0
+     },
+     "cheapest items first": {
+      "weighted_backlog_left": 151294722734.0,
+      "high_risk_left": 8060832447.0,
+      "sites_still_carrying_high_risk": 239.0,
+      "peak_weighted_exposure": 151294722734.0,
+      "spent": 927167300.0,
+      "site_visits": 2523.0,
+      "spent_on_mobilisation": 126150000.0
+     },
+     "do nothing": {
+      "weighted_backlog_left": 155275033824.0,
+      "high_risk_left": 8219549457.0,
+      "sites_still_carrying_high_risk": 750.0,
+      "peak_weighted_exposure": 155275033824.0,
+      "spent": 0.0,
+      "site_visits": 0.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "random": {
+      "weighted_backlog_left": 149916430346.0,
+      "high_risk_left": 7962756594.0,
+      "sites_still_carrying_high_risk": 717.0,
+      "peak_weighted_exposure": 149916430346.0,
+      "spent": 927167300.0,
+      "site_visits": 206.0,
+      "spent_on_mobilisation": 10283333.0
+     },
+     "worst backlog per m2": {
+      "weighted_backlog_left": 142438678537.0,
+      "high_risk_left": 7005084382.0,
+      "sites_still_carrying_high_risk": 743.0,
+      "peak_weighted_exposure": 142438678537.0,
+      "spent": 927167300.0,
+      "site_visits": 30.0,
+      "spent_on_mobilisation": 1500000.0
+     },
+     "worst site first": {
+      "weighted_backlog_left": 139951398117.0,
+      "high_risk_left": 6687185886.0,
+      "sites_still_carrying_high_risk": 750.0,
+      "peak_weighted_exposure": 139951398117.0,
+      "spent": 927167300.0,
+      "site_visits": 5.0,
+      "spent_on_mobilisation": 250000.0
+     }
+    }
+   },
+   {
+    "budget_share": 0.05,
+    "mobilisation": 50000.0,
+    "weighting": "flat",
+    "best_policy": "worst site first",
+    "tied_for_best": [
+     "worst site first"
+    ],
+    "best_weighted_left": 32587585437.940052,
+    "doing_nothing_leaves": 34119949008.563553,
+    "worst_sensible_rule_leaves": 32974362799.778667,
+    "sites_left_exposed_best": 750.0,
+    "by_policy": {
+     "by avoided growth": {
+      "weighted_backlog_left": 32605628112.0,
+      "high_risk_left": 6705228560.0,
+      "sites_still_carrying_high_risk": 550.0,
+      "peak_weighted_exposure": 32605628112.0,
+      "spent": 927167300.0,
+      "site_visits": 205.0,
+      "spent_on_mobilisation": 10250000.0
+     },
+     "by risk band": {
+      "weighted_backlog_left": 32708681919.0,
+      "high_risk_left": 7904389467.0,
+      "sites_still_carrying_high_risk": 718.0,
+      "peak_weighted_exposure": 32708681919.0,
+      "spent": 927167300.0,
+      "site_visits": 92.0,
+      "spent_on_mobilisation": 4600000.0
+     },
+     "cheapest items first": {
+      "weighted_backlog_left": 32974362800.0,
+      "high_risk_left": 8060832447.0,
+      "sites_still_carrying_high_risk": 239.0,
+      "peak_weighted_exposure": 32974362800.0,
+      "spent": 927167300.0,
+      "site_visits": 2523.0,
+      "spent_on_mobilisation": 126150000.0
+     },
+     "do nothing": {
+      "weighted_backlog_left": 34119949009.0,
+      "high_risk_left": 8219549457.0,
+      "sites_still_carrying_high_risk": 750.0,
+      "peak_weighted_exposure": 34119949009.0,
+      "spent": 0.0,
+      "site_visits": 0.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "random": {
+      "weighted_backlog_left": 32719734302.0,
+      "high_risk_left": 7962756594.0,
+      "sites_still_carrying_high_risk": 717.0,
+      "peak_weighted_exposure": 32719734302.0,
+      "spent": 927167300.0,
+      "site_visits": 206.0,
+      "spent_on_mobilisation": 10283333.0
+     },
+     "worst backlog per m2": {
+      "weighted_backlog_left": 32647805212.0,
+      "high_risk_left": 7005084382.0,
+      "sites_still_carrying_high_risk": 743.0,
+      "peak_weighted_exposure": 32647805212.0,
+      "spent": 927167300.0,
+      "site_visits": 30.0,
+      "spent_on_mobilisation": 1500000.0
+     },
+     "worst site first": {
+      "weighted_backlog_left": 32587585438.0,
+      "high_risk_left": 6687185886.0,
+      "sites_still_carrying_high_risk": 750.0,
+      "peak_weighted_exposure": 32587585438.0,
+      "spent": 927167300.0,
+      "site_visits": 5.0,
+      "spent_on_mobilisation": 250000.0
+     }
+    }
+   },
+   {
+    "budget_share": 0.05,
+    "mobilisation": 50000.0,
+    "weighting": "steep",
+    "best_policy": "worst site first",
+    "tied_for_best": [
+     "worst site first"
+    ],
+    "best_weighted_left": 388642692827.2477,
+    "doing_nothing_leaves": 449937235652.1876,
+    "worst_sensible_rule_leaves": 439827180629.6236,
+    "sites_left_exposed_best": 750.0,
+    "by_policy": {
+     "by avoided growth": {
+      "weighted_backlog_left": 389364399776.0,
+      "high_risk_left": 6705228560.0,
+      "sites_still_carrying_high_risk": 550.0,
+      "peak_weighted_exposure": 389364399776.0,
+      "spent": 927167300.0,
+      "site_visits": 205.0,
+      "spent_on_mobilisation": 10250000.0
+     },
+     "by risk band": {
+      "weighted_backlog_left": 389364399776.0,
+      "high_risk_left": 6705228560.0,
+      "sites_still_carrying_high_risk": 550.0,
+      "peak_weighted_exposure": 389364399776.0,
+      "spent": 927167300.0,
+      "site_visits": 205.0,
+      "spent_on_mobilisation": 10250000.0
+     },
+     "cheapest items first": {
+      "weighted_backlog_left": 439827180630.0,
+      "high_risk_left": 8060832447.0,
+      "sites_still_carrying_high_risk": 239.0,
+      "peak_weighted_exposure": 439827180630.0,
+      "spent": 927167300.0,
+      "site_visits": 2523.0,
+      "spent_on_mobilisation": 126150000.0
+     },
+     "do nothing": {
+      "weighted_backlog_left": 449937235652.0,
+      "high_risk_left": 8219549457.0,
+      "sites_still_carrying_high_risk": 750.0,
+      "peak_weighted_exposure": 449937235652.0,
+      "spent": 0.0,
+      "site_visits": 0.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "random": {
+      "weighted_backlog_left": 435631206898.0,
+      "high_risk_left": 7962756594.0,
+      "sites_still_carrying_high_risk": 717.0,
+      "peak_weighted_exposure": 435631206898.0,
+      "spent": 927167300.0,
+      "site_visits": 206.0,
+      "spent_on_mobilisation": 10283333.0
+     },
+     "worst backlog per m2": {
+      "weighted_backlog_left": 400156686904.0,
+      "high_risk_left": 7005084382.0,
+      "sites_still_carrying_high_risk": 743.0,
+      "peak_weighted_exposure": 400156686904.0,
+      "spent": 927167300.0,
+      "site_visits": 30.0,
+      "spent_on_mobilisation": 1500000.0
+     },
+     "worst site first": {
+      "weighted_backlog_left": 388642692827.0,
+      "high_risk_left": 6687185886.0,
+      "sites_still_carrying_high_risk": 750.0,
+      "peak_weighted_exposure": 388642692827.0,
+      "spent": 927167300.0,
+      "site_visits": 5.0,
+      "spent_on_mobilisation": 250000.0
+     }
+    }
+   },
+   {
+    "budget_share": 0.1,
+    "mobilisation": 0.0,
+    "weighting": "as published",
+    "best_policy": "by avoided growth",
+    "tied_for_best": [
+     "by avoided growth",
+     "by risk band",
+     "worst site first"
+    ],
+    "best_weighted_left": 124619496497.96112,
+    "doing_nothing_leaves": 155275033823.53156,
+    "worst_sensible_rule_leaves": 145627326565.6309,
+    "sites_left_exposed_best": 413.0,
+    "by_policy": {
+     "by avoided growth": {
+      "weighted_backlog_left": 124619496498.0,
+      "high_risk_left": 5153995724.0,
+      "sites_still_carrying_high_risk": 413.0,
+      "peak_weighted_exposure": 124619496498.0,
+      "spent": 1854334600.0,
+      "site_visits": 342.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "by risk band": {
+      "weighted_backlog_left": 124619496498.0,
+      "high_risk_left": 5153995724.0,
+      "sites_still_carrying_high_risk": 413.0,
+      "peak_weighted_exposure": 124619496498.0,
+      "spent": 1854334600.0,
+      "site_visits": 342.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "cheapest items first": {
+      "weighted_backlog_left": 145627326566.0,
+      "high_risk_left": 7812097196.0,
+      "sites_still_carrying_high_risk": 150.0,
+      "peak_weighted_exposure": 145627326566.0,
+      "spent": 1854334600.0,
+      "site_visits": 2403.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "do nothing": {
+      "weighted_backlog_left": 155275033824.0,
+      "high_risk_left": 8219549457.0,
+      "sites_still_carrying_high_risk": 750.0,
+      "peak_weighted_exposure": 155275033824.0,
+      "spent": 0.0,
+      "site_visits": 0.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "random": {
+      "weighted_backlog_left": 143665263862.0,
+      "high_risk_left": 7634895476.0,
+      "sites_still_carrying_high_risk": 685.0,
+      "peak_weighted_exposure": 143665263862.0,
+      "spent": 1854334600.0,
+      "site_visits": 409.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "worst backlog per m2": {
+      "weighted_backlog_left": 129004596884.0,
+      "high_risk_left": 5762605420.0,
+      "sites_still_carrying_high_risk": 737.0,
+      "peak_weighted_exposure": 129004596884.0,
+      "spent": 1854334600.0,
+      "site_visits": 40.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "worst site first": {
+      "weighted_backlog_left": 124619496498.0,
+      "high_risk_left": 5153995724.0,
+      "sites_still_carrying_high_risk": 741.0,
+      "peak_weighted_exposure": 124619496498.0,
+      "spent": 1854334600.0,
+      "site_visits": 14.0,
+      "spent_on_mobilisation": 0.0
+     }
+    }
+   },
+   {
+    "budget_share": 0.1,
+    "mobilisation": 0.0,
+    "weighting": "flat",
+    "best_policy": "by avoided growth",
+    "tied_for_best": [
+     "by avoided growth",
+     "worst site first"
+    ],
+    "best_weighted_left": 31054395276.006508,
+    "doing_nothing_leaves": 34119949008.563553,
+    "worst_sensible_rule_leaves": 31396070029.363575,
+    "sites_left_exposed_best": 413.0,
+    "by_policy": {
+     "by avoided growth": {
+      "weighted_backlog_left": 31054395276.0,
+      "high_risk_left": 5153995724.0,
+      "sites_still_carrying_high_risk": 413.0,
+      "peak_weighted_exposure": 31054395276.0,
+      "spent": 1854334600.0,
+      "site_visits": 342.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "by risk band": {
+      "weighted_backlog_left": 31286849408.0,
+      "high_risk_left": 7606057487.0,
+      "sites_still_carrying_high_risk": 712.0,
+      "peak_weighted_exposure": 31286849408.0,
+      "spent": 1854334600.0,
+      "site_visits": 82.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "cheapest items first": {
+      "weighted_backlog_left": 31396070029.0,
+      "high_risk_left": 7812097196.0,
+      "sites_still_carrying_high_risk": 150.0,
+      "peak_weighted_exposure": 31396070029.0,
+      "spent": 1854334600.0,
+      "site_visits": 2403.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "do nothing": {
+      "weighted_backlog_left": 34119949009.0,
+      "high_risk_left": 8219549457.0,
+      "sites_still_carrying_high_risk": 750.0,
+      "peak_weighted_exposure": 34119949009.0,
+      "spent": 0.0,
+      "site_visits": 0.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "random": {
+      "weighted_backlog_left": 31296219741.0,
+      "high_risk_left": 7634895476.0,
+      "sites_still_carrying_high_risk": 685.0,
+      "peak_weighted_exposure": 31296219741.0,
+      "spent": 1854334600.0,
+      "site_visits": 409.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "worst backlog per m2": {
+      "weighted_backlog_left": 31141610783.0,
+      "high_risk_left": 5762605420.0,
+      "sites_still_carrying_high_risk": 737.0,
+      "peak_weighted_exposure": 31141610783.0,
+      "spent": 1854334600.0,
+      "site_visits": 40.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "worst site first": {
+      "weighted_backlog_left": 31054395276.0,
+      "high_risk_left": 5153995724.0,
+      "sites_still_carrying_high_risk": 741.0,
+      "peak_weighted_exposure": 31054395276.0,
+      "spent": 1854334600.0,
+      "site_visits": 14.0,
+      "spent_on_mobilisation": 0.0
+     }
+    }
+   },
+   {
+    "budget_share": 0.1,
+    "mobilisation": 0.0,
+    "weighting": "steep",
+    "best_policy": "by avoided growth",
+    "tied_for_best": [
+     "by avoided growth",
+     "by risk band",
+     "worst site first"
+    ],
+    "best_weighted_left": 327315086349.9059,
+    "doing_nothing_leaves": 449937235652.1876,
+    "worst_sensible_rule_leaves": 424996646702.51764,
+    "sites_left_exposed_best": 413.0,
+    "by_policy": {
+     "by avoided growth": {
+      "weighted_backlog_left": 327315086350.0,
+      "high_risk_left": 5153995724.0,
+      "sites_still_carrying_high_risk": 413.0,
+      "peak_weighted_exposure": 327315086350.0,
+      "spent": 1854334600.0,
+      "site_visits": 342.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "by risk band": {
+      "weighted_backlog_left": 327315086350.0,
+      "high_risk_left": 5153995724.0,
+      "sites_still_carrying_high_risk": 413.0,
+      "peak_weighted_exposure": 327315086350.0,
+      "spent": 1854334600.0,
+      "site_visits": 342.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "cheapest items first": {
+      "weighted_backlog_left": 424996646703.0,
+      "high_risk_left": 7812097196.0,
+      "sites_still_carrying_high_risk": 150.0,
+      "peak_weighted_exposure": 424996646703.0,
+      "spent": 1854334600.0,
+      "site_visits": 2403.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "do nothing": {
+      "weighted_backlog_left": 449937235652.0,
+      "high_risk_left": 8219549457.0,
+      "sites_still_carrying_high_risk": 750.0,
+      "peak_weighted_exposure": 449937235652.0,
+      "spent": 0.0,
+      "site_visits": 0.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "random": {
+      "weighted_backlog_left": 417738282017.0,
+      "high_risk_left": 7634895476.0,
+      "sites_still_carrying_high_risk": 685.0,
+      "peak_weighted_exposure": 417738282017.0,
+      "spent": 1854334600.0,
+      "site_visits": 409.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "worst backlog per m2": {
+      "weighted_backlog_left": 348461185770.0,
+      "high_risk_left": 5762605420.0,
+      "sites_still_carrying_high_risk": 737.0,
+      "peak_weighted_exposure": 348461185770.0,
+      "spent": 1854334600.0,
+      "site_visits": 40.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "worst site first": {
+      "weighted_backlog_left": 327315086350.0,
+      "high_risk_left": 5153995724.0,
+      "sites_still_carrying_high_risk": 741.0,
+      "peak_weighted_exposure": 327315086350.0,
+      "spent": 1854334600.0,
+      "site_visits": 14.0,
+      "spent_on_mobilisation": 0.0
+     }
+    }
+   },
+   {
+    "budget_share": 0.1,
+    "mobilisation": 50000.0,
+    "weighting": "as published",
+    "best_policy": "worst site first",
+    "tied_for_best": [
+     "worst site first"
+    ],
+    "best_weighted_left": 124630787214.11877,
+    "doing_nothing_leaves": 155275033823.53156,
+    "worst_sensible_rule_leaves": 146431504171.59116,
+    "sites_left_exposed_best": 741.0,
+    "by_policy": {
+     "by avoided growth": {
+      "weighted_backlog_left": 125049564019.0,
+      "high_risk_left": 5197002477.0,
+      "sites_still_carrying_high_risk": 265.0,
+      "peak_weighted_exposure": 125049564019.0,
+      "spent": 1854334600.0,
+      "site_visits": 490.0,
+      "spent_on_mobilisation": 24500000.0
+     },
+     "by risk band": {
+      "weighted_backlog_left": 125049564019.0,
+      "high_risk_left": 5197002477.0,
+      "sites_still_carrying_high_risk": 265.0,
+      "peak_weighted_exposure": 125049564019.0,
+      "spent": 1854334600.0,
+      "site_visits": 490.0,
+      "spent_on_mobilisation": 24500000.0
+     },
+     "cheapest items first": {
+      "weighted_backlog_left": 146431504172.0,
+      "high_risk_left": 7853781954.0,
+      "sites_still_carrying_high_risk": 159.0,
+      "peak_weighted_exposure": 146431504172.0,
+      "spent": 1854334600.0,
+      "site_visits": 2489.0,
+      "spent_on_mobilisation": 124450000.0
+     },
+     "do nothing": {
+      "weighted_backlog_left": 155275033824.0,
+      "high_risk_left": 8219549457.0,
+      "sites_still_carrying_high_risk": 750.0,
+      "peak_weighted_exposure": 155275033824.0,
+      "spent": 0.0,
+      "site_visits": 0.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "random": {
+      "weighted_backlog_left": 143772366000.0,
+      "high_risk_left": 7639242967.0,
+      "sites_still_carrying_high_risk": 688.0,
+      "peak_weighted_exposure": 143772366000.0,
+      "spent": 1854334600.0,
+      "site_visits": 397.0,
+      "spent_on_mobilisation": 19866667.0
+     },
+     "worst backlog per m2": {
+      "weighted_backlog_left": 129019460661.0,
+      "high_risk_left": 5762722673.0,
+      "sites_still_carrying_high_risk": 737.0,
+      "peak_weighted_exposure": 129019460661.0,
+      "spent": 1854334600.0,
+      "site_visits": 40.0,
+      "spent_on_mobilisation": 2000000.0
+     },
+     "worst site first": {
+      "weighted_backlog_left": 124630787214.0,
+      "high_risk_left": 5155124796.0,
+      "sites_still_carrying_high_risk": 741.0,
+      "peak_weighted_exposure": 124630787214.0,
+      "spent": 1854334600.0,
+      "site_visits": 14.0,
+      "spent_on_mobilisation": 700000.0
+     }
+    }
+   },
+   {
+    "budget_share": 0.1,
+    "mobilisation": 50000.0,
+    "weighting": "flat",
+    "best_policy": "worst site first",
+    "tied_for_best": [
+     "worst site first"
+    ],
+    "best_weighted_left": 31055524347.622272,
+    "doing_nothing_leaves": 34119949008.563553,
+    "worst_sensible_rule_leaves": 31609329382.327408,
+    "sites_left_exposed_best": 741.0,
+    "by_policy": {
+     "by avoided growth": {
+      "weighted_backlog_left": 31097402028.0,
+      "high_risk_left": 5197002477.0,
+      "sites_still_carrying_high_risk": 265.0,
+      "peak_weighted_exposure": 31097402028.0,
+      "spent": 1854334600.0,
+      "site_visits": 490.0,
+      "spent_on_mobilisation": 24500000.0
+     },
+     "by risk band": {
+      "weighted_backlog_left": 31293440124.0,
+      "high_risk_left": 7609267020.0,
+      "sites_still_carrying_high_risk": 712.0,
+      "peak_weighted_exposure": 31293440124.0,
+      "spent": 1854334600.0,
+      "site_visits": 82.0,
+      "spent_on_mobilisation": 4100000.0
+     },
+     "cheapest items first": {
+      "weighted_backlog_left": 31609329382.0,
+      "high_risk_left": 7853781954.0,
+      "sites_still_carrying_high_risk": 159.0,
+      "peak_weighted_exposure": 31609329382.0,
+      "spent": 1854334600.0,
+      "site_visits": 2489.0,
+      "spent_on_mobilisation": 124450000.0
+     },
+     "do nothing": {
+      "weighted_backlog_left": 34119949009.0,
+      "high_risk_left": 8219549457.0,
+      "sites_still_carrying_high_risk": 750.0,
+      "peak_weighted_exposure": 34119949009.0,
+      "spent": 0.0,
+      "site_visits": 0.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "random": {
+      "weighted_backlog_left": 31326155431.0,
+      "high_risk_left": 7639242967.0,
+      "sites_still_carrying_high_risk": 688.0,
+      "peak_weighted_exposure": 31326155431.0,
+      "spent": 1854334600.0,
+      "site_visits": 397.0,
+      "spent_on_mobilisation": 19866667.0
+     },
+     "worst backlog per m2": {
+      "weighted_backlog_left": 31145150847.0,
+      "high_risk_left": 5762722673.0,
+      "sites_still_carrying_high_risk": 737.0,
+      "peak_weighted_exposure": 31145150847.0,
+      "spent": 1854334600.0,
+      "site_visits": 40.0,
+      "spent_on_mobilisation": 2000000.0
+     },
+     "worst site first": {
+      "weighted_backlog_left": 31055524348.0,
+      "high_risk_left": 5155124796.0,
+      "sites_still_carrying_high_risk": 741.0,
+      "peak_weighted_exposure": 31055524348.0,
+      "spent": 1854334600.0,
+      "site_visits": 14.0,
+      "spent_on_mobilisation": 700000.0
+     }
+    }
+   },
+   {
+    "budget_share": 0.1,
+    "mobilisation": 50000.0,
+    "weighting": "steep",
+    "best_policy": "worst site first",
+    "tied_for_best": [
+     "worst site first"
+    ],
+    "best_weighted_left": 327360249214.5365,
+    "doing_nothing_leaves": 449937235652.1876,
+    "worst_sensible_rule_leaves": 427221608859.62256,
+    "sites_left_exposed_best": 741.0,
+    "by_policy": {
+     "by avoided growth": {
+      "weighted_backlog_left": 329035356435.0,
+      "high_risk_left": 5197002477.0,
+      "sites_still_carrying_high_risk": 265.0,
+      "peak_weighted_exposure": 329035356435.0,
+      "spent": 1854334600.0,
+      "site_visits": 490.0,
+      "spent_on_mobilisation": 24500000.0
+     },
+     "by risk band": {
+      "weighted_backlog_left": 329035356435.0,
+      "high_risk_left": 5197002477.0,
+      "sites_still_carrying_high_risk": 265.0,
+      "peak_weighted_exposure": 329035356435.0,
+      "spent": 1854334600.0,
+      "site_visits": 490.0,
+      "spent_on_mobilisation": 24500000.0
+     },
+     "cheapest items first": {
+      "weighted_backlog_left": 427221608860.0,
+      "high_risk_left": 7853781954.0,
+      "sites_still_carrying_high_risk": 159.0,
+      "peak_weighted_exposure": 427221608860.0,
+      "spent": 1854334600.0,
+      "site_visits": 2489.0,
+      "spent_on_mobilisation": 124450000.0
+     },
+     "do nothing": {
+      "weighted_backlog_left": 449937235652.0,
+      "high_risk_left": 8219549457.0,
+      "sites_still_carrying_high_risk": 750.0,
+      "peak_weighted_exposure": 449937235652.0,
+      "spent": 0.0,
+      "site_visits": 0.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "random": {
+      "weighted_backlog_left": 418011495772.0,
+      "high_risk_left": 7639242967.0,
+      "sites_still_carrying_high_risk": 688.0,
+      "peak_weighted_exposure": 418011495772.0,
+      "spent": 1854334600.0,
+      "site_visits": 397.0,
+      "spent_on_mobilisation": 19866667.0
+     },
+     "worst backlog per m2": {
+      "weighted_backlog_left": 348493258396.0,
+      "high_risk_left": 5762722673.0,
+      "sites_still_carrying_high_risk": 737.0,
+      "peak_weighted_exposure": 348493258396.0,
+      "spent": 1854334600.0,
+      "site_visits": 40.0,
+      "spent_on_mobilisation": 2000000.0
+     },
+     "worst site first": {
+      "weighted_backlog_left": 327360249215.0,
+      "high_risk_left": 5155124796.0,
+      "sites_still_carrying_high_risk": 741.0,
+      "peak_weighted_exposure": 327360249215.0,
+      "spent": 1854334600.0,
+      "site_visits": 14.0,
+      "spent_on_mobilisation": 700000.0
+     }
+    }
+   },
+   {
+    "budget_share": 0.25,
+    "mobilisation": 0.0,
+    "weighting": "as published",
+    "best_policy": "worst site first",
+    "tied_for_best": [
+     "by avoided growth",
+     "by risk band",
+     "worst site first"
+    ],
+    "best_weighted_left": 78636190509.60542,
+    "doing_nothing_leaves": 155275033823.53156,
+    "worst_sensible_rule_leaves": 130446515845.20648,
+    "sites_left_exposed_best": 623.0,
+    "by_policy": {
+     "by avoided growth": {
+      "weighted_backlog_left": 78636190510.0,
+      "high_risk_left": 555665126.0,
+      "sites_still_carrying_high_risk": 35.0,
+      "peak_weighted_exposure": 78636190510.0,
+      "spent": 4635836500.0,
+      "site_visits": 720.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "by risk band": {
+      "weighted_backlog_left": 78636190510.0,
+      "high_risk_left": 555665126.0,
+      "sites_still_carrying_high_risk": 35.0,
+      "peak_weighted_exposure": 78636190510.0,
+      "spent": 4635836500.0,
+      "site_visits": 720.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "cheapest items first": {
+      "weighted_backlog_left": 130446515845.0,
+      "high_risk_left": 7038378804.0,
+      "sites_still_carrying_high_risk": 77.0,
+      "peak_weighted_exposure": 130446515845.0,
+      "spent": 4635836500.0,
+      "site_visits": 2231.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "do nothing": {
+      "weighted_backlog_left": 155275033824.0,
+      "high_risk_left": 8219549457.0,
+      "sites_still_carrying_high_risk": 750.0,
+      "peak_weighted_exposure": 155275033824.0,
+      "spent": 0.0,
+      "site_visits": 0.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "random": {
+      "weighted_backlog_left": 124243865156.0,
+      "high_risk_left": 6592311957.0,
+      "sites_still_carrying_high_risk": 592.0,
+      "peak_weighted_exposure": 124243865156.0,
+      "spent": 4635836500.0,
+      "site_visits": 1097.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "worst backlog per m2": {
+      "weighted_backlog_left": 107592258959.0,
+      "high_risk_left": 4543034048.0,
+      "sites_still_carrying_high_risk": 723.0,
+      "peak_weighted_exposure": 107592258959.0,
+      "spent": 4635836500.0,
+      "site_visits": 102.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "worst site first": {
+      "weighted_backlog_left": 78636190510.0,
+      "high_risk_left": 555665126.0,
+      "sites_still_carrying_high_risk": 623.0,
+      "peak_weighted_exposure": 78636190510.0,
+      "spent": 4635836500.0,
+      "site_visits": 132.0,
+      "spent_on_mobilisation": 0.0
+     }
+    }
+   },
+   {
+    "budget_share": 0.25,
+    "mobilisation": 0.0,
+    "weighting": "flat",
+    "best_policy": "worst site first",
+    "tied_for_best": [
+     "by avoided growth",
+     "worst site first"
+    ],
+    "best_weighted_left": 26456064677.17094,
+    "doing_nothing_leaves": 34119949008.563553,
+    "worst_sensible_rule_leaves": 27346550612.017212,
+    "sites_left_exposed_best": 623.0,
+    "by_policy": {
+     "by avoided growth": {
+      "weighted_backlog_left": 26456064677.0,
+      "high_risk_left": 555665126.0,
+      "sites_still_carrying_high_risk": 35.0,
+      "peak_weighted_exposure": 26456064677.0,
+      "spent": 4635836500.0,
+      "site_visits": 720.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "by risk band": {
+      "weighted_backlog_left": 27021614799.0,
+      "high_risk_left": 6392439530.0,
+      "sites_still_carrying_high_risk": 627.0,
+      "peak_weighted_exposure": 27021614799.0,
+      "spent": 4635836500.0,
+      "site_visits": 308.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "cheapest items first": {
+      "weighted_backlog_left": 27346550612.0,
+      "high_risk_left": 7038378804.0,
+      "sites_still_carrying_high_risk": 77.0,
+      "peak_weighted_exposure": 27346550612.0,
+      "spent": 4635836500.0,
+      "site_visits": 2231.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "do nothing": {
+      "weighted_backlog_left": 34119949009.0,
+      "high_risk_left": 8219549457.0,
+      "sites_still_carrying_high_risk": 750.0,
+      "peak_weighted_exposure": 34119949009.0,
+      "spent": 0.0,
+      "site_visits": 0.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "random": {
+      "weighted_backlog_left": 27046360371.0,
+      "high_risk_left": 6592311957.0,
+      "sites_still_carrying_high_risk": 592.0,
+      "peak_weighted_exposure": 27046360371.0,
+      "spent": 4635836500.0,
+      "site_visits": 1097.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "worst backlog per m2": {
+      "weighted_backlog_left": 26764399989.0,
+      "high_risk_left": 4543034048.0,
+      "sites_still_carrying_high_risk": 723.0,
+      "peak_weighted_exposure": 26764399989.0,
+      "spent": 4635836500.0,
+      "site_visits": 102.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "worst site first": {
+      "weighted_backlog_left": 26456064677.0,
+      "high_risk_left": 555665126.0,
+      "sites_still_carrying_high_risk": 623.0,
+      "peak_weighted_exposure": 26456064677.0,
+      "spent": 4635836500.0,
+      "site_visits": 132.0,
+      "spent_on_mobilisation": 0.0
+     }
+    }
+   },
+   {
+    "budget_share": 0.25,
+    "mobilisation": 0.0,
+    "weighting": "steep",
+    "best_policy": "worst site first",
+    "tied_for_best": [
+     "by avoided growth",
+     "by risk band",
+     "worst site first"
+    ],
+    "best_weighted_left": 143381862396.48315,
+    "doing_nothing_leaves": 449937235652.1876,
+    "worst_sensible_rule_leaves": 382656170808.51904,
+    "sites_left_exposed_best": 623.0,
+    "by_policy": {
+     "by avoided growth": {
+      "weighted_backlog_left": 143381862396.0,
+      "high_risk_left": 555665126.0,
+      "sites_still_carrying_high_risk": 35.0,
+      "peak_weighted_exposure": 209800840026.0,
+      "spent": 4635836500.0,
+      "site_visits": 720.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "by risk band": {
+      "weighted_backlog_left": 143381862396.0,
+      "high_risk_left": 555665126.0,
+      "sites_still_carrying_high_risk": 35.0,
+      "peak_weighted_exposure": 209800840026.0,
+      "spent": 4635836500.0,
+      "site_visits": 720.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "cheapest items first": {
+      "weighted_backlog_left": 382656170809.0,
+      "high_risk_left": 7038378804.0,
+      "sites_still_carrying_high_risk": 77.0,
+      "peak_weighted_exposure": 382656170809.0,
+      "spent": 4635836500.0,
+      "site_visits": 2231.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "do nothing": {
+      "weighted_backlog_left": 449937235652.0,
+      "high_risk_left": 8219549457.0,
+      "sites_still_carrying_high_risk": 750.0,
+      "peak_weighted_exposure": 449937235652.0,
+      "spent": 0.0,
+      "site_visits": 0.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "random": {
+      "weighted_backlog_left": 361097091381.0,
+      "high_risk_left": 6592311957.0,
+      "sites_still_carrying_high_risk": 592.0,
+      "peak_weighted_exposure": 361097091381.0,
+      "spent": 4635836500.0,
+      "site_visits": 1097.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "worst backlog per m2": {
+      "weighted_backlog_left": 284426364238.0,
+      "high_risk_left": 4543034048.0,
+      "sites_still_carrying_high_risk": 723.0,
+      "peak_weighted_exposure": 284426364238.0,
+      "spent": 4635836500.0,
+      "site_visits": 102.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "worst site first": {
+      "weighted_backlog_left": 143381862396.0,
+      "high_risk_left": 555665126.0,
+      "sites_still_carrying_high_risk": 623.0,
+      "peak_weighted_exposure": 209800840026.0,
+      "spent": 4635836500.0,
+      "site_visits": 132.0,
+      "spent_on_mobilisation": 0.0
+     }
+    }
+   },
+   {
+    "budget_share": 0.25,
+    "mobilisation": 50000.0,
+    "weighting": "as published",
+    "best_policy": "worst site first",
+    "tied_for_best": [
+     "worst site first"
+    ],
+    "best_weighted_left": 78726059490.73988,
+    "doing_nothing_leaves": 155275033823.53156,
+    "worst_sensible_rule_leaves": 131108111772.68124,
+    "sites_left_exposed_best": 624.0,
+    "by_policy": {
+     "by avoided growth": {
+      "weighted_backlog_left": 79266522016.0,
+      "high_risk_left": 618698276.0,
+      "sites_still_carrying_high_risk": 23.0,
+      "peak_weighted_exposure": 79266522016.0,
+      "spent": 4635836500.0,
+      "site_visits": 732.0,
+      "spent_on_mobilisation": 36600000.0
+     },
+     "by risk band": {
+      "weighted_backlog_left": 79266522016.0,
+      "high_risk_left": 618698276.0,
+      "sites_still_carrying_high_risk": 23.0,
+      "peak_weighted_exposure": 79266522016.0,
+      "spent": 4635836500.0,
+      "site_visits": 732.0,
+      "spent_on_mobilisation": 36600000.0
+     },
+     "cheapest items first": {
+      "weighted_backlog_left": 131108111773.0,
+      "high_risk_left": 7074850802.0,
+      "sites_still_carrying_high_risk": 79.0,
+      "peak_weighted_exposure": 131108111773.0,
+      "spent": 4635836500.0,
+      "site_visits": 2250.0,
+      "spent_on_mobilisation": 112500000.0
+     },
+     "do nothing": {
+      "weighted_backlog_left": 155275033824.0,
+      "high_risk_left": 8219549457.0,
+      "sites_still_carrying_high_risk": 750.0,
+      "peak_weighted_exposure": 155275033824.0,
+      "spent": 0.0,
+      "site_visits": 0.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "random": {
+      "weighted_backlog_left": 124707813724.0,
+      "high_risk_left": 6623522228.0,
+      "sites_still_carrying_high_risk": 593.0,
+      "peak_weighted_exposure": 124707813724.0,
+      "spent": 4635836500.0,
+      "site_visits": 1090.0,
+      "spent_on_mobilisation": 54516667.0
+     },
+     "worst backlog per m2": {
+      "weighted_backlog_left": 107636809199.0,
+      "high_risk_left": 4546469323.0,
+      "sites_still_carrying_high_risk": 723.0,
+      "peak_weighted_exposure": 107636809199.0,
+      "spent": 4635836500.0,
+      "site_visits": 102.0,
+      "spent_on_mobilisation": 5100000.0
+     },
+     "worst site first": {
+      "weighted_backlog_left": 78726059491.0,
+      "high_risk_left": 564652024.0,
+      "sites_still_carrying_high_risk": 624.0,
+      "peak_weighted_exposure": 78726059491.0,
+      "spent": 4635836500.0,
+      "site_visits": 131.0,
+      "spent_on_mobilisation": 6550000.0
+     }
+    }
+   },
+   {
+    "budget_share": 0.25,
+    "mobilisation": 50000.0,
+    "weighting": "flat",
+    "best_policy": "worst site first",
+    "tied_for_best": [
+     "worst site first"
+    ],
+    "best_weighted_left": 26465051575.28438,
+    "doing_nothing_leaves": 34119949008.563553,
+    "worst_sensible_rule_leaves": 27540413474.28424,
+    "sites_left_exposed_best": 624.0,
+    "by_policy": {
+     "by avoided growth": {
+      "weighted_backlog_left": 26519097828.0,
+      "high_risk_left": 618698276.0,
+      "sites_still_carrying_high_risk": 23.0,
+      "peak_weighted_exposure": 26519097828.0,
+      "spent": 4635836500.0,
+      "site_visits": 732.0,
+      "spent_on_mobilisation": 36600000.0
+     },
+     "by risk band": {
+      "weighted_backlog_left": 27044763768.0,
+      "high_risk_left": 6392439530.0,
+      "sites_still_carrying_high_risk": 627.0,
+      "peak_weighted_exposure": 27044763768.0,
+      "spent": 4635836500.0,
+      "site_visits": 308.0,
+      "spent_on_mobilisation": 15400000.0
+     },
+     "cheapest items first": {
+      "weighted_backlog_left": 27540413474.0,
+      "high_risk_left": 7074850802.0,
+      "sites_still_carrying_high_risk": 79.0,
+      "peak_weighted_exposure": 27540413474.0,
+      "spent": 4635836500.0,
+      "site_visits": 2250.0,
+      "spent_on_mobilisation": 112500000.0
+     },
+     "do nothing": {
+      "weighted_backlog_left": 34119949009.0,
+      "high_risk_left": 8219549457.0,
+      "sites_still_carrying_high_risk": 750.0,
+      "peak_weighted_exposure": 34119949009.0,
+      "spent": 0.0,
+      "site_visits": 0.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "random": {
+      "weighted_backlog_left": 27131618381.0,
+      "high_risk_left": 6623522228.0,
+      "sites_still_carrying_high_risk": 593.0,
+      "peak_weighted_exposure": 27131618381.0,
+      "spent": 4635836500.0,
+      "site_visits": 1090.0,
+      "spent_on_mobilisation": 54516667.0
+     },
+     "worst backlog per m2": {
+      "weighted_backlog_left": 26772652539.0,
+      "high_risk_left": 4546469323.0,
+      "sites_still_carrying_high_risk": 723.0,
+      "peak_weighted_exposure": 26772652539.0,
+      "spent": 4635836500.0,
+      "site_visits": 102.0,
+      "spent_on_mobilisation": 5100000.0
+     },
+     "worst site first": {
+      "weighted_backlog_left": 26465051575.0,
+      "high_risk_left": 564652024.0,
+      "sites_still_carrying_high_risk": 624.0,
+      "peak_weighted_exposure": 26465051575.0,
+      "spent": 4635836500.0,
+      "site_visits": 131.0,
+      "spent_on_mobilisation": 6550000.0
+     }
+    }
+   },
+   {
+    "budget_share": 0.25,
+    "mobilisation": 50000.0,
+    "weighting": "steep",
+    "best_policy": "worst site first",
+    "tied_for_best": [
+     "worst site first"
+    ],
+    "best_weighted_left": 143741338321.02094,
+    "doing_nothing_leaves": 449937235652.1876,
+    "worst_sensible_rule_leaves": 384477709779.00525,
+    "sites_left_exposed_best": 624.0,
+    "by_policy": {
+     "by avoided growth": {
+      "weighted_backlog_left": 145903188422.0,
+      "high_risk_left": 618698276.0,
+      "sites_still_carrying_high_risk": 23.0,
+      "peak_weighted_exposure": 209800840026.0,
+      "spent": 4635836500.0,
+      "site_visits": 732.0,
+      "spent_on_mobilisation": 36600000.0
+     },
+     "by risk band": {
+      "weighted_backlog_left": 145903188422.0,
+      "high_risk_left": 618698276.0,
+      "sites_still_carrying_high_risk": 23.0,
+      "peak_weighted_exposure": 209800840026.0,
+      "spent": 4635836500.0,
+      "site_visits": 732.0,
+      "spent_on_mobilisation": 36600000.0
+     },
+     "cheapest items first": {
+      "weighted_backlog_left": 384477709779.0,
+      "high_risk_left": 7074850802.0,
+      "sites_still_carrying_high_risk": 79.0,
+      "peak_weighted_exposure": 384477709779.0,
+      "spent": 4635836500.0,
+      "site_visits": 2250.0,
+      "spent_on_mobilisation": 112500000.0
+     },
+     "do nothing": {
+      "weighted_backlog_left": 449937235652.0,
+      "high_risk_left": 8219549457.0,
+      "sites_still_carrying_high_risk": 750.0,
+      "peak_weighted_exposure": 449937235652.0,
+      "spent": 0.0,
+      "site_visits": 0.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "random": {
+      "weighted_backlog_left": 362624634722.0,
+      "high_risk_left": 6623522228.0,
+      "sites_still_carrying_high_risk": 593.0,
+      "peak_weighted_exposure": 362624634722.0,
+      "spent": 4635836500.0,
+      "site_visits": 1090.0,
+      "spent_on_mobilisation": 54516667.0
+     },
+     "worst backlog per m2": {
+      "weighted_backlog_left": 284577445951.0,
+      "high_risk_left": 4546469323.0,
+      "sites_still_carrying_high_risk": 723.0,
+      "peak_weighted_exposure": 284577445951.0,
+      "spent": 4635836500.0,
+      "site_visits": 102.0,
+      "spent_on_mobilisation": 5100000.0
+     },
+     "worst site first": {
+      "weighted_backlog_left": 143741338321.0,
+      "high_risk_left": 564652024.0,
+      "sites_still_carrying_high_risk": 624.0,
+      "peak_weighted_exposure": 209800840026.0,
+      "spent": 4635836500.0,
+      "site_visits": 131.0,
+      "spent_on_mobilisation": 6550000.0
+     }
+    }
+   },
+   {
+    "budget_share": 0.5,
+    "mobilisation": 0.0,
+    "weighting": "as published",
+    "best_policy": "by avoided growth",
+    "tied_for_best": [
+     "by avoided growth",
+     "by risk band"
+    ],
+    "best_weighted_left": 45839426717.75433,
+    "doing_nothing_leaves": 155275033823.53156,
+    "worst_sensible_rule_leaves": 103847042959.15047,
+    "sites_left_exposed_best": 0.0,
+    "by_policy": {
+     "by avoided growth": {
+      "weighted_backlog_left": 45839426718.0,
+      "high_risk_left": 0.0,
+      "sites_still_carrying_high_risk": 0.0,
+      "peak_weighted_exposure": 74424983894.0,
+      "spent": 9271673000.0,
+      "site_visits": 1542.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "by risk band": {
+      "weighted_backlog_left": 45839426718.0,
+      "high_risk_left": 0.0,
+      "sites_still_carrying_high_risk": 0.0,
+      "peak_weighted_exposure": 74424983894.0,
+      "spent": 9271673000.0,
+      "site_visits": 1542.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "cheapest items first": {
+      "weighted_backlog_left": 103847042959.0,
+      "high_risk_left": 6057847140.0,
+      "sites_still_carrying_high_risk": 42.0,
+      "peak_weighted_exposure": 103847042959.0,
+      "spent": 9271673000.0,
+      "site_visits": 2165.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "do nothing": {
+      "weighted_backlog_left": 155275033824.0,
+      "high_risk_left": 8219549457.0,
+      "sites_still_carrying_high_risk": 750.0,
+      "peak_weighted_exposure": 155275033824.0,
+      "spent": 0.0,
+      "site_visits": 0.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "random": {
+      "weighted_backlog_left": 92509615157.0,
+      "high_risk_left": 5045031355.0,
+      "sites_still_carrying_high_risk": 425.0,
+      "peak_weighted_exposure": 92509615157.0,
+      "spent": 9271673000.0,
+      "site_visits": 2082.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "worst backlog per m2": {
+      "weighted_backlog_left": 74869795298.0,
+      "high_risk_left": 2924799146.0,
+      "sites_still_carrying_high_risk": 683.0,
+      "peak_weighted_exposure": 74869795298.0,
+      "spent": 9271673000.0,
+      "site_visits": 392.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "worst site first": {
+      "weighted_backlog_left": 54010511695.0,
+      "high_risk_left": 0.0,
+      "sites_still_carrying_high_risk": 0.0,
+      "peak_weighted_exposure": 74424983894.0,
+      "spent": 9271673000.0,
+      "site_visits": 1101.0,
+      "spent_on_mobilisation": 0.0
+     }
+    }
+   },
+   {
+    "budget_share": 0.5,
+    "mobilisation": 0.0,
+    "weighting": "flat",
+    "best_policy": "by avoided growth",
+    "tied_for_best": [
+     "by avoided growth"
+    ],
+    "best_weighted_left": 19090371417.6943,
+    "doing_nothing_leaves": 34119949008.563553,
+    "worst_sensible_rule_leaves": 20425135697.92266,
+    "sites_left_exposed_best": 0.0,
+    "by_policy": {
+     "by avoided growth": {
+      "weighted_backlog_left": 19090371418.0,
+      "high_risk_left": 0.0,
+      "sites_still_carrying_high_risk": 0.0,
+      "peak_weighted_exposure": 19090371418.0,
+      "spent": 9271673000.0,
+      "site_visits": 1542.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "by risk band": {
+      "weighted_backlog_left": 19988240810.0,
+      "high_risk_left": 5408853651.0,
+      "sites_still_carrying_high_risk": 437.0,
+      "peak_weighted_exposure": 19988240810.0,
+      "spent": 9271673000.0,
+      "site_visits": 712.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "cheapest items first": {
+      "weighted_backlog_left": 20425135698.0,
+      "high_risk_left": 6057847140.0,
+      "sites_still_carrying_high_risk": 42.0,
+      "peak_weighted_exposure": 20425135698.0,
+      "spent": 9271673000.0,
+      "site_visits": 2165.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "do nothing": {
+      "weighted_backlog_left": 34119949009.0,
+      "high_risk_left": 8219549457.0,
+      "sites_still_carrying_high_risk": 750.0,
+      "peak_weighted_exposure": 34119949009.0,
+      "spent": 0.0,
+      "site_visits": 0.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "random": {
+      "weighted_backlog_left": 19974161348.0,
+      "high_risk_left": 5045031355.0,
+      "sites_still_carrying_high_risk": 425.0,
+      "peak_weighted_exposure": 19974161348.0,
+      "spent": 9271673000.0,
+      "site_visits": 2082.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "worst backlog per m2": {
+      "weighted_backlog_left": 19536502449.0,
+      "high_risk_left": 2924799146.0,
+      "sites_still_carrying_high_risk": 683.0,
+      "peak_weighted_exposure": 19536502449.0,
+      "spent": 9271673000.0,
+      "site_visits": 392.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "worst site first": {
+      "weighted_backlog_left": 19209269454.0,
+      "high_risk_left": 0.0,
+      "sites_still_carrying_high_risk": 0.0,
+      "peak_weighted_exposure": 19209269454.0,
+      "spent": 9271673000.0,
+      "site_visits": 1101.0,
+      "spent_on_mobilisation": 0.0
+     }
+    }
+   },
+   {
+    "budget_share": 0.5,
+    "mobilisation": 0.0,
+    "weighting": "steep",
+    "best_policy": "by avoided growth",
+    "tied_for_best": [
+     "by avoided growth",
+     "by risk band"
+    ],
+    "best_weighted_left": 66675032299.632454,
+    "doing_nothing_leaves": 449937235652.1876,
+    "worst_sensible_rule_leaves": 315376501900.08215,
+    "sites_left_exposed_best": 0.0,
+    "by_policy": {
+     "by avoided growth": {
+      "weighted_backlog_left": 66675032300.0,
+      "high_risk_left": 0.0,
+      "sites_still_carrying_high_risk": 0.0,
+      "peak_weighted_exposure": 209800840026.0,
+      "spent": 9271673000.0,
+      "site_visits": 1542.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "by risk band": {
+      "weighted_backlog_left": 66675032300.0,
+      "high_risk_left": 0.0,
+      "sites_still_carrying_high_risk": 0.0,
+      "peak_weighted_exposure": 209800840026.0,
+      "spent": 9271673000.0,
+      "site_visits": 1542.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "cheapest items first": {
+      "weighted_backlog_left": 315376501900.0,
+      "high_risk_left": 6057847140.0,
+      "sites_still_carrying_high_risk": 42.0,
+      "peak_weighted_exposure": 315376501900.0,
+      "spent": 9271673000.0,
+      "site_visits": 2165.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "do nothing": {
+      "weighted_backlog_left": 449937235652.0,
+      "high_risk_left": 8219549457.0,
+      "sites_still_carrying_high_risk": 750.0,
+      "peak_weighted_exposure": 449937235652.0,
+      "spent": 0.0,
+      "site_visits": 0.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "random": {
+      "weighted_backlog_left": 271510372327.0,
+      "high_risk_left": 5045031355.0,
+      "sites_still_carrying_high_risk": 425.0,
+      "peak_weighted_exposure": 271510372327.0,
+      "spent": 9271673000.0,
+      "site_visits": 2082.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "worst backlog per m2": {
+      "weighted_backlog_left": 192306451399.0,
+      "high_risk_left": 2924799146.0,
+      "sites_still_carrying_high_risk": 683.0,
+      "peak_weighted_exposure": 209800840026.0,
+      "spent": 9271673000.0,
+      "site_visits": 392.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "worst site first": {
+      "weighted_backlog_left": 89332421619.0,
+      "high_risk_left": 0.0,
+      "sites_still_carrying_high_risk": 0.0,
+      "peak_weighted_exposure": 209800840026.0,
+      "spent": 9271673000.0,
+      "site_visits": 1101.0,
+      "spent_on_mobilisation": 0.0
+     }
+    }
+   },
+   {
+    "budget_share": 0.5,
+    "mobilisation": 50000.0,
+    "weighting": "as published",
+    "best_policy": "by avoided growth",
+    "tied_for_best": [
+     "by avoided growth",
+     "by risk band"
+    ],
+    "best_weighted_left": 46315866185.96802,
+    "doing_nothing_leaves": 155275033823.53156,
+    "worst_sensible_rule_leaves": 104403146390.46628,
+    "sites_left_exposed_best": 0.0,
+    "by_policy": {
+     "by avoided growth": {
+      "weighted_backlog_left": 46315866186.0,
+      "high_risk_left": 0.0,
+      "sites_still_carrying_high_risk": 0.0,
+      "peak_weighted_exposure": 74424983894.0,
+      "spent": 9271673000.0,
+      "site_visits": 1485.0,
+      "spent_on_mobilisation": 74250000.0
+     },
+     "by risk band": {
+      "weighted_backlog_left": 46315866186.0,
+      "high_risk_left": 0.0,
+      "sites_still_carrying_high_risk": 0.0,
+      "peak_weighted_exposure": 74424983894.0,
+      "spent": 9271673000.0,
+      "site_visits": 1485.0,
+      "spent_on_mobilisation": 74250000.0
+     },
+     "cheapest items first": {
+      "weighted_backlog_left": 104403146390.0,
+      "high_risk_left": 6057847140.0,
+      "sites_still_carrying_high_risk": 42.0,
+      "peak_weighted_exposure": 104403146390.0,
+      "spent": 9271673000.0,
+      "site_visits": 2176.0,
+      "spent_on_mobilisation": 108800000.0
+     },
+     "do nothing": {
+      "weighted_backlog_left": 155275033824.0,
+      "high_risk_left": 8219549457.0,
+      "sites_still_carrying_high_risk": 750.0,
+      "peak_weighted_exposure": 155275033824.0,
+      "spent": 0.0,
+      "site_visits": 0.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "random": {
+      "weighted_backlog_left": 93218065304.0,
+      "high_risk_left": 5080637731.0,
+      "sites_still_carrying_high_risk": 429.0,
+      "peak_weighted_exposure": 93218065304.0,
+      "spent": 9271673000.0,
+      "site_visits": 2061.0,
+      "spent_on_mobilisation": 103050000.0
+     },
+     "worst backlog per m2": {
+      "weighted_backlog_left": 74987855280.0,
+      "high_risk_left": 2924799146.0,
+      "sites_still_carrying_high_risk": 683.0,
+      "peak_weighted_exposure": 74987855280.0,
+      "spent": 9271673000.0,
+      "site_visits": 389.0,
+      "spent_on_mobilisation": 19450000.0
+     },
+     "worst site first": {
+      "weighted_backlog_left": 54281729755.0,
+      "high_risk_left": 0.0,
+      "sites_still_carrying_high_risk": 0.0,
+      "peak_weighted_exposure": 74424983894.0,
+      "spent": 9271673000.0,
+      "site_visits": 1096.0,
+      "spent_on_mobilisation": 54800000.0
+     }
+    }
+   },
+   {
+    "budget_share": 0.5,
+    "mobilisation": 50000.0,
+    "weighting": "flat",
+    "best_policy": "by avoided growth",
+    "tied_for_best": [
+     "by avoided growth"
+    ],
+    "best_weighted_left": 19209481284.747723,
+    "doing_nothing_leaves": 34119949008.563553,
+    "worst_sensible_rule_leaves": 20624936714.956657,
+    "sites_left_exposed_best": 0.0,
+    "by_policy": {
+     "by avoided growth": {
+      "weighted_backlog_left": 19209481285.0,
+      "high_risk_left": 0.0,
+      "sites_still_carrying_high_risk": 0.0,
+      "peak_weighted_exposure": 19209481285.0,
+      "spent": 9271673000.0,
+      "site_visits": 1485.0,
+      "spent_on_mobilisation": 74250000.0
+     },
+     "by risk band": {
+      "weighted_backlog_left": 19972619404.0,
+      "high_risk_left": 4987141816.0,
+      "sites_still_carrying_high_risk": 441.0,
+      "peak_weighted_exposure": 19972619404.0,
+      "spent": 9271673000.0,
+      "site_visits": 694.0,
+      "spent_on_mobilisation": 34700000.0
+     },
+     "cheapest items first": {
+      "weighted_backlog_left": 20624936715.0,
+      "high_risk_left": 6057847140.0,
+      "sites_still_carrying_high_risk": 42.0,
+      "peak_weighted_exposure": 20624936715.0,
+      "spent": 9271673000.0,
+      "site_visits": 2176.0,
+      "spent_on_mobilisation": 108800000.0
+     },
+     "do nothing": {
+      "weighted_backlog_left": 34119949009.0,
+      "high_risk_left": 8219549457.0,
+      "sites_still_carrying_high_risk": 750.0,
+      "peak_weighted_exposure": 34119949009.0,
+      "spent": 0.0,
+      "site_visits": 0.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "random": {
+      "weighted_backlog_left": 20139065659.0,
+      "high_risk_left": 5080637731.0,
+      "sites_still_carrying_high_risk": 429.0,
+      "peak_weighted_exposure": 20139065659.0,
+      "spent": 9271673000.0,
+      "site_visits": 2061.0,
+      "spent_on_mobilisation": 103050000.0
+     },
+     "worst backlog per m2": {
+      "weighted_backlog_left": 19566017444.0,
+      "high_risk_left": 2924799146.0,
+      "sites_still_carrying_high_risk": 683.0,
+      "peak_weighted_exposure": 19566017444.0,
+      "spent": 9271673000.0,
+      "site_visits": 389.0,
+      "spent_on_mobilisation": 19450000.0
+     },
+     "worst site first": {
+      "weighted_backlog_left": 19289229557.0,
+      "high_risk_left": 0.0,
+      "sites_still_carrying_high_risk": 0.0,
+      "peak_weighted_exposure": 19289229557.0,
+      "spent": 9271673000.0,
+      "site_visits": 1096.0,
+      "spent_on_mobilisation": 54800000.0
+     }
+    }
+   },
+   {
+    "budget_share": 0.5,
+    "mobilisation": 50000.0,
+    "weighting": "steep",
+    "best_policy": "by avoided growth",
+    "tied_for_best": [
+     "by avoided growth",
+     "by risk band"
+    ],
+    "best_weighted_left": 67627911236.05982,
+    "doing_nothing_leaves": 449937235652.1876,
+    "worst_sensible_rule_leaves": 316245608125.8937,
+    "sites_left_exposed_best": 0.0,
+    "by_policy": {
+     "by avoided growth": {
+      "weighted_backlog_left": 67627911236.0,
+      "high_risk_left": 0.0,
+      "sites_still_carrying_high_risk": 0.0,
+      "peak_weighted_exposure": 209800840026.0,
+      "spent": 9271673000.0,
+      "site_visits": 1485.0,
+      "spent_on_mobilisation": 74250000.0
+     },
+     "by risk band": {
+      "weighted_backlog_left": 67627911236.0,
+      "high_risk_left": 0.0,
+      "sites_still_carrying_high_risk": 0.0,
+      "peak_weighted_exposure": 209800840026.0,
+      "spent": 9271673000.0,
+      "site_visits": 1485.0,
+      "spent_on_mobilisation": 74250000.0
+     },
+     "cheapest items first": {
+      "weighted_backlog_left": 316245608126.0,
+      "high_risk_left": 6057847140.0,
+      "sites_still_carrying_high_risk": 42.0,
+      "peak_weighted_exposure": 316245608126.0,
+      "spent": 9271673000.0,
+      "site_visits": 2176.0,
+      "spent_on_mobilisation": 108800000.0
+     },
+     "do nothing": {
+      "weighted_backlog_left": 449937235652.0,
+      "high_risk_left": 8219549457.0,
+      "sites_still_carrying_high_risk": 750.0,
+      "peak_weighted_exposure": 449937235652.0,
+      "spent": 0.0,
+      "site_visits": 0.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "random": {
+      "weighted_backlog_left": 273516793424.0,
+      "high_risk_left": 5080637731.0,
+      "sites_still_carrying_high_risk": 429.0,
+      "peak_weighted_exposure": 273594056806.0,
+      "spent": 9271673000.0,
+      "site_visits": 2061.0,
+      "spent_on_mobilisation": 103050000.0
+     },
+     "worst backlog per m2": {
+      "weighted_backlog_left": 192542571362.0,
+      "high_risk_left": 2924799146.0,
+      "sites_still_carrying_high_risk": 683.0,
+      "peak_weighted_exposure": 209800840026.0,
+      "spent": 9271673000.0,
+      "site_visits": 389.0,
+      "spent_on_mobilisation": 19450000.0
+     },
+     "worst site first": {
+      "weighted_backlog_left": 89826308491.0,
+      "high_risk_left": 0.0,
+      "sites_still_carrying_high_risk": 0.0,
+      "peak_weighted_exposure": 209800840026.0,
+      "spent": 9271673000.0,
+      "site_visits": 1096.0,
+      "spent_on_mobilisation": 54800000.0
+     }
+    }
+   },
+   {
+    "budget_share": 1.0,
+    "mobilisation": 0.0,
+    "weighting": "as published",
+    "best_policy": "by avoided growth",
+    "tied_for_best": [
+     "by avoided growth",
+     "by risk band"
+    ],
+    "best_weighted_left": 6685315459.34558,
+    "doing_nothing_leaves": 155275033823.53156,
+    "worst_sensible_rule_leaves": 40592245743.54614,
+    "sites_left_exposed_best": 0.0,
+    "by_policy": {
+     "by avoided growth": {
+      "weighted_backlog_left": 6685315459.0,
+      "high_risk_left": 0.0,
+      "sites_still_carrying_high_risk": 0.0,
+      "peak_weighted_exposure": 74424983894.0,
+      "spent": 18543346000.0,
+      "site_visits": 3583.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "by risk band": {
+      "weighted_backlog_left": 6685315459.0,
+      "high_risk_left": 0.0,
+      "sites_still_carrying_high_risk": 0.0,
+      "peak_weighted_exposure": 74424983894.0,
+      "spent": 18543346000.0,
+      "site_visits": 3583.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "cheapest items first": {
+      "weighted_backlog_left": 40592245744.0,
+      "high_risk_left": 2935809642.0,
+      "sites_still_carrying_high_risk": 9.0,
+      "peak_weighted_exposure": 74424983894.0,
+      "spent": 18543346000.0,
+      "site_visits": 2076.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "do nothing": {
+      "weighted_backlog_left": 155275033824.0,
+      "high_risk_left": 8219549457.0,
+      "sites_still_carrying_high_risk": 750.0,
+      "peak_weighted_exposure": 155275033824.0,
+      "spent": 0.0,
+      "site_visits": 0.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "random": {
+      "weighted_backlog_left": 27775889455.0,
+      "high_risk_left": 1544768710.0,
+      "sites_still_carrying_high_risk": 135.0,
+      "peak_weighted_exposure": 74424983894.0,
+      "spent": 18543346000.0,
+      "site_visits": 3610.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "worst backlog per m2": {
+      "weighted_backlog_left": 19203230011.0,
+      "high_risk_left": 983782508.0,
+      "sites_still_carrying_high_risk": 551.0,
+      "peak_weighted_exposure": 74424983894.0,
+      "spent": 18543346000.0,
+      "site_visits": 1458.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "worst site first": {
+      "weighted_backlog_left": 14444128135.0,
+      "high_risk_left": 0.0,
+      "sites_still_carrying_high_risk": 0.0,
+      "peak_weighted_exposure": 74424983894.0,
+      "spent": 18543346000.0,
+      "site_visits": 2093.0,
+      "spent_on_mobilisation": 0.0
+     }
+    }
+   },
+   {
+    "budget_share": 1.0,
+    "mobilisation": 0.0,
+    "weighting": "flat",
+    "best_policy": "by avoided growth",
+    "tied_for_best": [
+     "by avoided growth"
+    ],
+    "best_weighted_left": 4722217183.95946,
+    "doing_nothing_leaves": 34119949008.563553,
+    "worst_sensible_rule_leaves": 6270148366.543684,
+    "sites_left_exposed_best": 0.0,
+    "by_policy": {
+     "by avoided growth": {
+      "weighted_backlog_left": 4722217184.0,
+      "high_risk_left": 0.0,
+      "sites_still_carrying_high_risk": 0.0,
+      "peak_weighted_exposure": 17346525754.0,
+      "spent": 18543346000.0,
+      "site_visits": 3583.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "by risk band": {
+      "weighted_backlog_left": 5825500831.0,
+      "high_risk_left": 2072336343.0,
+      "sites_still_carrying_high_risk": 181.0,
+      "peak_weighted_exposure": 17346525754.0,
+      "spent": 18543346000.0,
+      "site_visits": 1372.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "cheapest items first": {
+      "weighted_backlog_left": 6270148367.0,
+      "high_risk_left": 2935809642.0,
+      "sites_still_carrying_high_risk": 9.0,
+      "peak_weighted_exposure": 17346525754.0,
+      "spent": 18543346000.0,
+      "site_visits": 2076.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "do nothing": {
+      "weighted_backlog_left": 34119949009.0,
+      "high_risk_left": 8219549457.0,
+      "sites_still_carrying_high_risk": 750.0,
+      "peak_weighted_exposure": 34119949009.0,
+      "spent": 0.0,
+      "site_visits": 0.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "random": {
+      "weighted_backlog_left": 5776370111.0,
+      "high_risk_left": 1544768710.0,
+      "sites_still_carrying_high_risk": 135.0,
+      "peak_weighted_exposure": 17346525754.0,
+      "spent": 18543346000.0,
+      "site_visits": 3610.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "worst backlog per m2": {
+      "weighted_backlog_left": 5259603531.0,
+      "high_risk_left": 983782508.0,
+      "sites_still_carrying_high_risk": 551.0,
+      "peak_weighted_exposure": 17346525754.0,
+      "spent": 18543346000.0,
+      "site_visits": 1458.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "worst site first": {
+      "weighted_backlog_left": 5212670680.0,
+      "high_risk_left": 0.0,
+      "sites_still_carrying_high_risk": 0.0,
+      "peak_weighted_exposure": 17346525754.0,
+      "spent": 18543346000.0,
+      "site_visits": 2093.0,
+      "spent_on_mobilisation": 0.0
+     }
+    }
+   },
+   {
+    "budget_share": 1.0,
+    "mobilisation": 0.0,
+    "weighting": "steep",
+    "best_policy": "by avoided growth",
+    "tied_for_best": [
+     "by avoided growth",
+     "by risk band"
+    ],
+    "best_weighted_left": 6685315459.34558,
+    "doing_nothing_leaves": 449937235652.1876,
+    "worst_sensible_rule_leaves": 137797478749.839,
+    "sites_left_exposed_best": 0.0,
+    "by_policy": {
+     "by avoided growth": {
+      "weighted_backlog_left": 6685315459.0,
+      "high_risk_left": 0.0,
+      "sites_still_carrying_high_risk": 0.0,
+      "peak_weighted_exposure": 209800840026.0,
+      "spent": 18543346000.0,
+      "site_visits": 3583.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "by risk band": {
+      "weighted_backlog_left": 6685315459.0,
+      "high_risk_left": 0.0,
+      "sites_still_carrying_high_risk": 0.0,
+      "peak_weighted_exposure": 209800840026.0,
+      "spent": 18543346000.0,
+      "site_visits": 3583.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "cheapest items first": {
+      "weighted_backlog_left": 137797478750.0,
+      "high_risk_left": 2935809642.0,
+      "sites_still_carrying_high_risk": 9.0,
+      "peak_weighted_exposure": 209800840026.0,
+      "spent": 18543346000.0,
+      "site_visits": 2076.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "do nothing": {
+      "weighted_backlog_left": 449937235652.0,
+      "high_risk_left": 8219549457.0,
+      "sites_still_carrying_high_risk": 750.0,
+      "peak_weighted_exposure": 449937235652.0,
+      "spent": 0.0,
+      "site_visits": 0.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "random": {
+      "weighted_backlog_left": 82832339854.0,
+      "high_risk_left": 1544768710.0,
+      "sites_still_carrying_high_risk": 135.0,
+      "peak_weighted_exposure": 209800840026.0,
+      "spent": 18543346000.0,
+      "site_visits": 3610.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "worst backlog per m2": {
+      "weighted_backlog_left": 53527294062.0,
+      "high_risk_left": 983782508.0,
+      "sites_still_carrying_high_risk": 551.0,
+      "peak_weighted_exposure": 209800840026.0,
+      "spent": 18543346000.0,
+      "site_visits": 1458.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "worst site first": {
+      "weighted_backlog_left": 23669299846.0,
+      "high_risk_left": 0.0,
+      "sites_still_carrying_high_risk": 0.0,
+      "peak_weighted_exposure": 209800840026.0,
+      "spent": 18543346000.0,
+      "site_visits": 2093.0,
+      "spent_on_mobilisation": 0.0
+     }
+    }
+   },
+   {
+    "budget_share": 1.0,
+    "mobilisation": 50000.0,
+    "weighting": "as published",
+    "best_policy": "by avoided growth",
+    "tied_for_best": [
+     "by avoided growth",
+     "by risk band"
+    ],
+    "best_weighted_left": 7231745534.634215,
+    "doing_nothing_leaves": 155275033823.53156,
+    "worst_sensible_rule_leaves": 40986993572.08053,
+    "sites_left_exposed_best": 0.0,
+    "by_policy": {
+     "by avoided growth": {
+      "weighted_backlog_left": 7231745535.0,
+      "high_risk_left": 0.0,
+      "sites_still_carrying_high_risk": 0.0,
+      "peak_weighted_exposure": 74424983894.0,
+      "spent": 18543346000.0,
+      "site_visits": 3483.0,
+      "spent_on_mobilisation": 174150000.0
+     },
+     "by risk band": {
+      "weighted_backlog_left": 7231745535.0,
+      "high_risk_left": 0.0,
+      "sites_still_carrying_high_risk": 0.0,
+      "peak_weighted_exposure": 74424983894.0,
+      "spent": 18543346000.0,
+      "site_visits": 3483.0,
+      "spent_on_mobilisation": 174150000.0
+     },
+     "cheapest items first": {
+      "weighted_backlog_left": 40986993572.0,
+      "high_risk_left": 2935809642.0,
+      "sites_still_carrying_high_risk": 9.0,
+      "peak_weighted_exposure": 74424983894.0,
+      "spent": 18543346000.0,
+      "site_visits": 2077.0,
+      "spent_on_mobilisation": 103850000.0
+     },
+     "do nothing": {
+      "weighted_backlog_left": 155275033824.0,
+      "high_risk_left": 8219549457.0,
+      "sites_still_carrying_high_risk": 750.0,
+      "peak_weighted_exposure": 155275033824.0,
+      "spent": 0.0,
+      "site_visits": 0.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "random": {
+      "weighted_backlog_left": 28844112506.0,
+      "high_risk_left": 1581104487.0,
+      "sites_still_carrying_high_risk": 139.0,
+      "peak_weighted_exposure": 74424983894.0,
+      "spent": 18543346000.0,
+      "site_visits": 3589.0,
+      "spent_on_mobilisation": 179433333.0
+     },
+     "worst backlog per m2": {
+      "weighted_backlog_left": 19519886123.0,
+      "high_risk_left": 993059681.0,
+      "sites_still_carrying_high_risk": 555.0,
+      "peak_weighted_exposure": 74424983894.0,
+      "spent": 18543346000.0,
+      "site_visits": 1441.0,
+      "spent_on_mobilisation": 72050000.0
+     },
+     "worst site first": {
+      "weighted_backlog_left": 14798697995.0,
+      "high_risk_left": 0.0,
+      "sites_still_carrying_high_risk": 0.0,
+      "peak_weighted_exposure": 74424983894.0,
+      "spent": 18543346000.0,
+      "site_visits": 2035.0,
+      "spent_on_mobilisation": 101750000.0
+     }
+    }
+   },
+   {
+    "budget_share": 1.0,
+    "mobilisation": 50000.0,
+    "weighting": "flat",
+    "best_policy": "by avoided growth",
+    "tied_for_best": [
+     "by avoided growth"
+    ],
+    "best_weighted_left": 4995432221.603777,
+    "doing_nothing_leaves": 34119949008.563553,
+    "worst_sensible_rule_leaves": 6467522280.810875,
+    "sites_left_exposed_best": 0.0,
+    "by_policy": {
+     "by avoided growth": {
+      "weighted_backlog_left": 4995432222.0,
+      "high_risk_left": 0.0,
+      "sites_still_carrying_high_risk": 0.0,
+      "peak_weighted_exposure": 17346525754.0,
+      "spent": 18543346000.0,
+      "site_visits": 3483.0,
+      "spent_on_mobilisation": 174150000.0
+     },
+     "by risk band": {
+      "weighted_backlog_left": 5921500090.0,
+      "high_risk_left": 1984147382.0,
+      "sites_still_carrying_high_risk": 204.0,
+      "peak_weighted_exposure": 17346525754.0,
+      "spent": 18543346000.0,
+      "site_visits": 1370.0,
+      "spent_on_mobilisation": 68500000.0
+     },
+     "cheapest items first": {
+      "weighted_backlog_left": 6467522281.0,
+      "high_risk_left": 2935809642.0,
+      "sites_still_carrying_high_risk": 9.0,
+      "peak_weighted_exposure": 17346525754.0,
+      "spent": 18543346000.0,
+      "site_visits": 2077.0,
+      "spent_on_mobilisation": 103850000.0
+     },
+     "do nothing": {
+      "weighted_backlog_left": 34119949009.0,
+      "high_risk_left": 8219549457.0,
+      "sites_still_carrying_high_risk": 750.0,
+      "peak_weighted_exposure": 34119949009.0,
+      "spent": 0.0,
+      "site_visits": 0.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "random": {
+      "weighted_backlog_left": 6058350770.0,
+      "high_risk_left": 1581104487.0,
+      "sites_still_carrying_high_risk": 139.0,
+      "peak_weighted_exposure": 17346525754.0,
+      "spent": 18543346000.0,
+      "site_visits": 3589.0,
+      "spent_on_mobilisation": 179433333.0
+     },
+     "worst backlog per m2": {
+      "weighted_backlog_left": 5357625152.0,
+      "high_risk_left": 993059681.0,
+      "sites_still_carrying_high_risk": 555.0,
+      "peak_weighted_exposure": 17346525754.0,
+      "spent": 18543346000.0,
+      "site_visits": 1441.0,
+      "spent_on_mobilisation": 72050000.0
+     },
+     "worst site first": {
+      "weighted_backlog_left": 5363636312.0,
+      "high_risk_left": 0.0,
+      "sites_still_carrying_high_risk": 0.0,
+      "peak_weighted_exposure": 17346525754.0,
+      "spent": 18543346000.0,
+      "site_visits": 2035.0,
+      "spent_on_mobilisation": 101750000.0
+     }
+    }
+   },
+   {
+    "budget_share": 1.0,
+    "mobilisation": 50000.0,
+    "weighting": "steep",
+    "best_policy": "by avoided growth",
+    "tied_for_best": [
+     "by avoided growth",
+     "by risk band"
+    ],
+    "best_weighted_left": 7231745534.634215,
+    "doing_nothing_leaves": 449937235652.1876,
+    "worst_sensible_rule_leaves": 138192226578.37338,
+    "sites_left_exposed_best": 0.0,
+    "by_policy": {
+     "by avoided growth": {
+      "weighted_backlog_left": 7231745535.0,
+      "high_risk_left": 0.0,
+      "sites_still_carrying_high_risk": 0.0,
+      "peak_weighted_exposure": 209800840026.0,
+      "spent": 18543346000.0,
+      "site_visits": 3483.0,
+      "spent_on_mobilisation": 174150000.0
+     },
+     "by risk band": {
+      "weighted_backlog_left": 7231745535.0,
+      "high_risk_left": 0.0,
+      "sites_still_carrying_high_risk": 0.0,
+      "peak_weighted_exposure": 209800840026.0,
+      "spent": 18543346000.0,
+      "site_visits": 3483.0,
+      "spent_on_mobilisation": 174150000.0
+     },
+     "cheapest items first": {
+      "weighted_backlog_left": 138192226578.0,
+      "high_risk_left": 2935809642.0,
+      "sites_still_carrying_high_risk": 9.0,
+      "peak_weighted_exposure": 209800840026.0,
+      "spent": 18543346000.0,
+      "site_visits": 2077.0,
+      "spent_on_mobilisation": 103850000.0
+     },
+     "do nothing": {
+      "weighted_backlog_left": 449937235652.0,
+      "high_risk_left": 8219549457.0,
+      "sites_still_carrying_high_risk": 750.0,
+      "peak_weighted_exposure": 449937235652.0,
+      "spent": 0.0,
+      "site_visits": 0.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "random": {
+      "weighted_backlog_left": 85461081850.0,
+      "high_risk_left": 1581104487.0,
+      "sites_still_carrying_high_risk": 139.0,
+      "peak_weighted_exposure": 209800840026.0,
+      "spent": 18543346000.0,
+      "site_visits": 3589.0,
+      "spent_on_mobilisation": 179433333.0
+     },
+     "worst backlog per m2": {
+      "weighted_backlog_left": 54231392885.0,
+      "high_risk_left": 993059681.0,
+      "sites_still_carrying_high_risk": 555.0,
+      "peak_weighted_exposure": 209800840026.0,
+      "spent": 18543346000.0,
+      "site_visits": 1441.0,
+      "spent_on_mobilisation": 72050000.0
+     },
+     "worst site first": {
+      "weighted_backlog_left": 24150647264.0,
+      "high_risk_left": 0.0,
+      "sites_still_carrying_high_risk": 0.0,
+      "peak_weighted_exposure": 209800840026.0,
+      "spent": 18543346000.0,
+      "site_visits": 2035.0,
+      "spent_on_mobilisation": 101750000.0
+     }
+    }
+   }
+  ],
+  "at_the_realistic_budget": [
+   {
+    "budget_share": 0.1,
+    "mobilisation": 0.0,
+    "weighting": "as published",
+    "best_policy": "by avoided growth",
+    "tied_for_best": [
+     "by avoided growth",
+     "by risk band",
+     "worst site first"
+    ],
+    "best_weighted_left": 124619496497.96112,
+    "doing_nothing_leaves": 155275033823.53156,
+    "worst_sensible_rule_leaves": 145627326565.6309,
+    "sites_left_exposed_best": 413.0,
+    "by_policy": {
+     "by avoided growth": {
+      "weighted_backlog_left": 124619496498.0,
+      "high_risk_left": 5153995724.0,
+      "sites_still_carrying_high_risk": 413.0,
+      "peak_weighted_exposure": 124619496498.0,
+      "spent": 1854334600.0,
+      "site_visits": 342.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "by risk band": {
+      "weighted_backlog_left": 124619496498.0,
+      "high_risk_left": 5153995724.0,
+      "sites_still_carrying_high_risk": 413.0,
+      "peak_weighted_exposure": 124619496498.0,
+      "spent": 1854334600.0,
+      "site_visits": 342.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "cheapest items first": {
+      "weighted_backlog_left": 145627326566.0,
+      "high_risk_left": 7812097196.0,
+      "sites_still_carrying_high_risk": 150.0,
+      "peak_weighted_exposure": 145627326566.0,
+      "spent": 1854334600.0,
+      "site_visits": 2403.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "do nothing": {
+      "weighted_backlog_left": 155275033824.0,
+      "high_risk_left": 8219549457.0,
+      "sites_still_carrying_high_risk": 750.0,
+      "peak_weighted_exposure": 155275033824.0,
+      "spent": 0.0,
+      "site_visits": 0.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "random": {
+      "weighted_backlog_left": 143665263862.0,
+      "high_risk_left": 7634895476.0,
+      "sites_still_carrying_high_risk": 685.0,
+      "peak_weighted_exposure": 143665263862.0,
+      "spent": 1854334600.0,
+      "site_visits": 409.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "worst backlog per m2": {
+      "weighted_backlog_left": 129004596884.0,
+      "high_risk_left": 5762605420.0,
+      "sites_still_carrying_high_risk": 737.0,
+      "peak_weighted_exposure": 129004596884.0,
+      "spent": 1854334600.0,
+      "site_visits": 40.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "worst site first": {
+      "weighted_backlog_left": 124619496498.0,
+      "high_risk_left": 5153995724.0,
+      "sites_still_carrying_high_risk": 741.0,
+      "peak_weighted_exposure": 124619496498.0,
+      "spent": 1854334600.0,
+      "site_visits": 14.0,
+      "spent_on_mobilisation": 0.0
+     }
+    }
+   },
+   {
+    "budget_share": 0.1,
+    "mobilisation": 50000.0,
+    "weighting": "as published",
+    "best_policy": "worst site first",
+    "tied_for_best": [
+     "worst site first"
+    ],
+    "best_weighted_left": 124630787214.11877,
+    "doing_nothing_leaves": 155275033823.53156,
+    "worst_sensible_rule_leaves": 146431504171.59116,
+    "sites_left_exposed_best": 741.0,
+    "by_policy": {
+     "by avoided growth": {
+      "weighted_backlog_left": 125049564019.0,
+      "high_risk_left": 5197002477.0,
+      "sites_still_carrying_high_risk": 265.0,
+      "peak_weighted_exposure": 125049564019.0,
+      "spent": 1854334600.0,
+      "site_visits": 490.0,
+      "spent_on_mobilisation": 24500000.0
+     },
+     "by risk band": {
+      "weighted_backlog_left": 125049564019.0,
+      "high_risk_left": 5197002477.0,
+      "sites_still_carrying_high_risk": 265.0,
+      "peak_weighted_exposure": 125049564019.0,
+      "spent": 1854334600.0,
+      "site_visits": 490.0,
+      "spent_on_mobilisation": 24500000.0
+     },
+     "cheapest items first": {
+      "weighted_backlog_left": 146431504172.0,
+      "high_risk_left": 7853781954.0,
+      "sites_still_carrying_high_risk": 159.0,
+      "peak_weighted_exposure": 146431504172.0,
+      "spent": 1854334600.0,
+      "site_visits": 2489.0,
+      "spent_on_mobilisation": 124450000.0
+     },
+     "do nothing": {
+      "weighted_backlog_left": 155275033824.0,
+      "high_risk_left": 8219549457.0,
+      "sites_still_carrying_high_risk": 750.0,
+      "peak_weighted_exposure": 155275033824.0,
+      "spent": 0.0,
+      "site_visits": 0.0,
+      "spent_on_mobilisation": 0.0
+     },
+     "random": {
+      "weighted_backlog_left": 143772366000.0,
+      "high_risk_left": 7639242967.0,
+      "sites_still_carrying_high_risk": 688.0,
+      "peak_weighted_exposure": 143772366000.0,
+      "spent": 1854334600.0,
+      "site_visits": 397.0,
+      "spent_on_mobilisation": 19866667.0
+     },
+     "worst backlog per m2": {
+      "weighted_backlog_left": 129019460661.0,
+      "high_risk_left": 5762722673.0,
+      "sites_still_carrying_high_risk": 737.0,
+      "peak_weighted_exposure": 129019460661.0,
+      "spent": 1854334600.0,
+      "site_visits": 40.0,
+      "spent_on_mobilisation": 2000000.0
+     },
+     "worst site first": {
+      "weighted_backlog_left": 124630787214.0,
+      "high_risk_left": 5155124796.0,
+      "sites_still_carrying_high_risk": 741.0,
+      "peak_weighted_exposure": 124630787214.0,
+      "spent": 1854334600.0,
+      "site_visits": 14.0,
+      "spent_on_mobilisation": 700000.0
+     }
+    }
+   }
+  ],
+  "ties_by_budget": {
+   "0.05": 0.5,
+   "0.1": 0.5,
+   "0.25": 0.5,
+   "0.5": 0.6666666666666666,
+   "1.0": 0.6666666666666666
+  },
+  "winner_counts": {
+   "by avoided growth": 17,
+   "worst site first": 13
+  },
+  "same_winner_everywhere": false,
+  "cost_of_the_worst_sensible_rule": {
+   "median_extra_share": 0.2965600165642882,
+   "largest_extra_share": 19.61196357715749
+  }
+ },
+ "retrieval": {
+  "by_method": {
+   "bm25": {
+    "queries": 257,
+    "recall_at_1": 0.17120622568093385,
+    "recall_at_5": 0.40077821011673154,
+    "recall_at_10": 0.5291828793774319,
+    "mean_reciprocal_rank": 0.28527759229112876,
+    "median_rank": 10.0
+   },
+   "tfidf": {
+    "queries": 257,
+    "recall_at_1": 0.2723735408560311,
+    "recall_at_5": 0.5719844357976653,
+    "recall_at_10": 0.6809338521400778,
+    "mean_reciprocal_rank": 0.4099068474603284,
+    "median_rank": 4.0
+   }
+  },
+  "better_retriever": "tfidf",
+  "passages": 257,
+  "corpus_sections": 11,
+  "calibration": {
+   "method": "tfidf",
+   "threshold": 0.14,
+   "balanced_accuracy": 1.0,
+   "answers_answerable_questions": 1.0,
+   "refuses_unanswerable_questions": 1.0,
+   "in_corpus_queries": 257,
+   "out_of_corpus_queries": 12,
+   "in_corpus_score_median": 0.7423598766326904,
+   "out_of_corpus_score_median": 0.018075938026110332,
+   "limitation": "the out-of-corpus set is twelve questions written by hand, and every in-corpus question is one sentence lifted from a single passage. Both are easier than a surveyor typing a real question that spans several sections, so this threshold is calibrated on a gentler distribution than it will meet in use."
+  }
+ },
+ "shortlist": {
+  "rows": 50,
+  "path": "reports/shortlist.csv",
+  "funded_this_round": 1,
+  "high_risk_on_the_list": 2874853464.0,
+  "rows_resting_on_an_estimate": 33,
+  "rows_from_a_formal_survey": 18,
+  "every_row_carries_a_citation": true
+ },
+ "seconds": 13.177497569995467
+}

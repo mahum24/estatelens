@@ -62,6 +62,11 @@ def run(progress=print) -> dict:
     report["deterioration"] = deterioration.summarise(frame)
 
     progress("prioritisation")
+    # Two sets of growth rates, and they are not interchangeable. These are
+    # fitted on every year, and are the ones to quote when describing the
+    # estate. The simulator check below deliberately fits on the early years
+    # only, so that the later ones are left to test it against.
+    report["growth_rates"] = prioritise.growth_rates(estate.sites())
     report["simulator_check"] = prioritise.validate()
     frame = prioritise.run(progress=lambda message: None)
     frame.to_csv(REPORTS / "prioritise_runs.csv", index=False)
